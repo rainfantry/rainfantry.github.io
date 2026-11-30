@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T04:58:06.632940+00:00",
-  "item_count": 48,
+  "generated_at": "2026-11-30T17:42:15.773746+00:00",
+  "item_count": 49,
   "sources": [
     "cisa_kev",
     "nvd",
@@ -326,7 +326,79 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-6224850805776684089",
+      "id": "hn-47392677",
+      "source": "Hacker News",
+      "source_icon": "🔶",
+      "title": "Show HN: Open-source playground to red-team AI agents with exploits published",
+      "url": "https://github.com/fabraix/playground",
+      "points": 30,
+      "published": "2026-03-15T22:29:46Z"
+    },
+    {
+      "id": "bc-9109466440572749694",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "points": 0,
+      "published": "2026-11-30T11:20:14-05:00"
+    },
+    {
+      "id": "bc-5287269474472296431",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "AI agents can cut security corners—and you wouldn’t even notice",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+      "points": 0,
+      "published": "2026-11-30T10:01:11-05:00"
+    },
+    {
+      "id": "bc-6097551111273071876",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "points": 0,
+      "published": "2026-11-30T08:08:08-05:00"
+    },
+    {
+      "id": "bc-1114020614970122480",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "points": 0,
+      "published": "2026-11-30T07:39:54-05:00"
+    },
+    {
+      "id": "bc-8233016396609319493",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Com group leader gets 14.5 years for blackmailing young girls",
+      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "points": 0,
+      "published": "2026-11-30T06:24:10-05:00"
+    },
+    {
+      "id": "bc-8467869158284637459",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "points": 0,
+      "published": "2026-11-30T05:10:14-05:00"
+    },
+    {
+      "id": "bc-5249134100808195173",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "points": 0,
+      "published": "2026-11-30T03:53:56-05:00"
+    },
+    {
+      "id": "bc-1251524086619668333",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
@@ -335,7 +407,7 @@
       "published": "2026-11-29T10:16:42-05:00"
     },
     {
-      "id": "bc-2692049591910845161",
+      "id": "bc-3312701130115696775",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Webz.io launches self-service dark web APIs with free monthly credits",
@@ -344,7 +416,7 @@
       "published": "2026-11-29T09:20:29-05:00"
     },
     {
-      "id": "bc-4638690996792126738",
+      "id": "bc-6298566514278226124",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "College Board confirms data breach after unauthorized password changes",
@@ -353,7 +425,7 @@
       "published": "2026-11-28T12:45:59-05:00"
     },
     {
-      "id": "bc-5415012296637712932",
+      "id": "bc-2780557345840314330",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
@@ -362,7 +434,7 @@
       "published": "2026-11-28T10:32:49-05:00"
     },
     {
-      "id": "bc-7278104069512999585",
+      "id": "bc-4713533873484180497",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "pCloud confirms password manager hack after suspicious login alerts",
@@ -371,7 +443,7 @@
       "published": "2026-11-27T14:26:04-05:00"
     },
     {
-      "id": "bc-4350176551989711284",
+      "id": "bc-785258072747883291",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New Boston Scientific data breach exposes personal, medical info",
@@ -380,7 +452,7 @@
       "published": "2026-11-27T13:57:42-05:00"
     },
     {
-      "id": "bc-5938282933297586418",
+      "id": "bc-669046584782555788",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
@@ -389,76 +461,13 @@
       "published": "2026-11-27T12:06:13-05:00"
     },
     {
-      "id": "bc-7897887384727598357",
+      "id": "bc-9163619311902947314",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
       "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
       "points": 0,
       "published": "2026-11-27T10:09:40-05:00"
-    },
-    {
-      "id": "bc-1749172079998358608",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "points": 0,
-      "published": "2026-11-27T10:00:10-05:00"
-    },
-    {
-      "id": "bc-683500936885202154",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "points": 0,
-      "published": "2026-11-27T09:22:06-05:00"
-    },
-    {
-      "id": "bc-3006791313346028834",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "points": 0,
-      "published": "2026-11-27T06:18:36-05:00"
-    },
-    {
-      "id": "bc-2397134777577196436",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "points": 0,
-      "published": "2026-11-27T05:10:15-05:00"
-    },
-    {
-      "id": "bc-785193237588072637",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-      "points": 0,
-      "published": "2026-11-27T04:56:36-05:00"
-    },
-    {
-      "id": "bc-184499611869504471",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-      "points": 0,
-      "published": "2026-11-27T04:08:16-05:00"
-    },
-    {
-      "id": "bc-3887267282159495123",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-      "points": 0,
-      "published": "2026-11-27T03:06:58-05:00"
     }
   ]
 }
