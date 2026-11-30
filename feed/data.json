@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T23:28:17.330953+00:00",
-  "item_count": 49,
+  "generated_at": "2026-11-30T04:58:06.632940+00:00",
+  "item_count": 48,
   "sources": [
     "cisa_kev",
     "nvd",
@@ -326,16 +326,7 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "hn-47392677",
-      "source": "Hacker News",
-      "source_icon": "🔶",
-      "title": "Show HN: Open-source playground to red-team AI agents with exploits published",
-      "url": "https://github.com/fabraix/playground",
-      "points": 30,
-      "published": "2026-03-15T22:29:46Z"
-    },
-    {
-      "id": "bc-8932933405529477065",
+      "id": "bc-6224850805776684089",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
@@ -344,7 +335,7 @@
       "published": "2026-11-29T10:16:42-05:00"
     },
     {
-      "id": "bc-1325330699938283804",
+      "id": "bc-2692049591910845161",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Webz.io launches self-service dark web APIs with free monthly credits",
@@ -353,7 +344,7 @@
       "published": "2026-11-29T09:20:29-05:00"
     },
     {
-      "id": "bc-2559645723264749703",
+      "id": "bc-4638690996792126738",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "College Board confirms data breach after unauthorized password changes",
@@ -362,7 +353,7 @@
       "published": "2026-11-28T12:45:59-05:00"
     },
     {
-      "id": "bc-6244048065461805353",
+      "id": "bc-5415012296637712932",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
@@ -371,7 +362,7 @@
       "published": "2026-11-28T10:32:49-05:00"
     },
     {
-      "id": "bc-4081557057074967991",
+      "id": "bc-7278104069512999585",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "pCloud confirms password manager hack after suspicious login alerts",
@@ -380,7 +371,7 @@
       "published": "2026-11-27T14:26:04-05:00"
     },
     {
-      "id": "bc-1283879967476304884",
+      "id": "bc-4350176551989711284",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New Boston Scientific data breach exposes personal, medical info",
@@ -389,7 +380,7 @@
       "published": "2026-11-27T13:57:42-05:00"
     },
     {
-      "id": "bc-1147397976561355625",
+      "id": "bc-5938282933297586418",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
@@ -398,7 +389,7 @@
       "published": "2026-11-27T12:06:13-05:00"
     },
     {
-      "id": "bc-2256777146578130638",
+      "id": "bc-7897887384727598357",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
@@ -407,7 +398,7 @@
       "published": "2026-11-27T10:09:40-05:00"
     },
     {
-      "id": "bc-3758052952139401435",
+      "id": "bc-1749172079998358608",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
@@ -416,7 +407,7 @@
       "published": "2026-11-27T10:00:10-05:00"
     },
     {
-      "id": "bc-2058678846087041955",
+      "id": "bc-683500936885202154",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
@@ -425,7 +416,7 @@
       "published": "2026-11-27T09:22:06-05:00"
     },
     {
-      "id": "bc-6168426737225995663",
+      "id": "bc-3006791313346028834",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft removes WSUS server role in Windows Server 2028",
@@ -434,7 +425,7 @@
       "published": "2026-11-27T06:18:36-05:00"
     },
     {
-      "id": "bc-5843731507441292566",
+      "id": "bc-2397134777577196436",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Drupal warns of new site takeover flaw exploited in attacks",
@@ -443,7 +434,7 @@
       "published": "2026-11-27T05:10:15-05:00"
     },
     {
-      "id": "bc-8727164713902330794",
+      "id": "bc-785193237588072637",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "SAP confirms security incident after suspicious GitHub activity",
@@ -452,7 +443,7 @@
       "published": "2026-11-27T04:56:36-05:00"
     },
     {
-      "id": "bc-8694155128600071711",
+      "id": "bc-184499611869504471",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
@@ -461,7 +452,7 @@
       "published": "2026-11-27T04:08:16-05:00"
     },
     {
-      "id": "bc-6233472857221252736",
+      "id": "bc-3887267282159495123",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
