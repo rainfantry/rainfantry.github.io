@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:42:15.773746+00:00",
+  "generated_at": "2026-12-01T08:02:53.800742+00:00",
   "item_count": 49,
   "sources": [
     "cisa_kev",
@@ -335,7 +335,43 @@
       "published": "2026-03-15T22:29:46Z"
     },
     {
-      "id": "bc-9109466440572749694",
+      "id": "bc-8579237869707417615",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "points": 0,
+      "published": "2026-12-01T02:00:00-05:00"
+    },
+    {
+      "id": "bc-871397006279780642",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "points": 0,
+      "published": "2026-11-30T18:16:29-05:00"
+    },
+    {
+      "id": "bc-1363607286890328162",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "points": 0,
+      "published": "2026-11-30T16:26:26-05:00"
+    },
+    {
+      "id": "bc-3028575284104234971",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "points": 0,
+      "published": "2026-11-30T15:18:59-05:00"
+    },
+    {
+      "id": "bc-1874681880759727053",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
@@ -344,7 +380,7 @@
       "published": "2026-11-30T11:20:14-05:00"
     },
     {
-      "id": "bc-5287269474472296431",
+      "id": "bc-8470216143048401484",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "AI agents can cut security corners—and you wouldn’t even notice",
@@ -353,7 +389,7 @@
       "published": "2026-11-30T10:01:11-05:00"
     },
     {
-      "id": "bc-6097551111273071876",
+      "id": "bc-8219272545314715928",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
@@ -362,7 +398,7 @@
       "published": "2026-11-30T08:08:08-05:00"
     },
     {
-      "id": "bc-1114020614970122480",
+      "id": "bc-19991611844145080",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
@@ -371,7 +407,7 @@
       "published": "2026-11-30T07:39:54-05:00"
     },
     {
-      "id": "bc-8233016396609319493",
+      "id": "bc-7276019091293450174",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Com group leader gets 14.5 years for blackmailing young girls",
@@ -380,7 +416,7 @@
       "published": "2026-11-30T06:24:10-05:00"
     },
     {
-      "id": "bc-8467869158284637459",
+      "id": "bc-9036086346000159828",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "RuneScape dev discloses breach, warns players to change passwords",
@@ -389,7 +425,7 @@
       "published": "2026-11-30T05:10:14-05:00"
     },
     {
-      "id": "bc-5249134100808195173",
+      "id": "bc-7181721756688808522",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "easyDNS data breach exposes customer personal info, AWS keys",
@@ -398,7 +434,7 @@
       "published": "2026-11-30T03:53:56-05:00"
     },
     {
-      "id": "bc-1251524086619668333",
+      "id": "bc-376611504785954019",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
@@ -407,7 +443,7 @@
       "published": "2026-11-29T10:16:42-05:00"
     },
     {
-      "id": "bc-3312701130115696775",
+      "id": "bc-8732795334200992568",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Webz.io launches self-service dark web APIs with free monthly credits",
@@ -416,7 +452,7 @@
       "published": "2026-11-29T09:20:29-05:00"
     },
     {
-      "id": "bc-6298566514278226124",
+      "id": "bc-6336117853426106100",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "College Board confirms data breach after unauthorized password changes",
@@ -425,49 +461,13 @@
       "published": "2026-11-28T12:45:59-05:00"
     },
     {
-      "id": "bc-2780557345840314330",
+      "id": "bc-2408188783845344490",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
       "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
       "points": 0,
       "published": "2026-11-28T10:32:49-05:00"
-    },
-    {
-      "id": "bc-4713533873484180497",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "points": 0,
-      "published": "2026-11-27T14:26:04-05:00"
-    },
-    {
-      "id": "bc-785258072747883291",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "points": 0,
-      "published": "2026-11-27T13:57:42-05:00"
-    },
-    {
-      "id": "bc-669046584782555788",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "points": 0,
-      "published": "2026-11-27T12:06:13-05:00"
-    },
-    {
-      "id": "bc-9163619311902947314",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "points": 0,
-      "published": "2026-11-27T10:09:40-05:00"
     }
   ]
 }
