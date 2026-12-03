@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:42:02.595673+00:00",
+  "generated_at": "2026-12-03T14:04:54.155416+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,139 +326,139 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-7240112660478979166",
+      "id": "bc-1204607122675914737",
       "source": "BleepingComputer",
       "source_icon": "📰",
-      "title": "Google upgrades Android security and scam protection features",
-      "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
       "points": 0,
-      "published": "2026-12-02T03:54:02-05:00"
+      "published": "2026-12-03T08:30:00-05:00"
     },
     {
-      "id": "bc-335326246389567087",
+      "id": "bc-8466922532491763341",
       "source": "BleepingComputer",
       "source_icon": "📰",
-      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
       "points": 0,
-      "published": "2026-12-01T16:59:05-05:00"
+      "published": "2026-12-03T06:33:14-05:00"
     },
     {
-      "id": "bc-6021696123515667753",
+      "id": "bc-6710207478283444195",
       "source": "BleepingComputer",
       "source_icon": "📰",
-      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
       "points": 0,
-      "published": "2026-12-01T15:35:25-05:00"
+      "published": "2026-12-03T05:20:08-05:00"
     },
     {
-      "id": "bc-5741859743732127451",
+      "id": "bc-3234592934220871704",
       "source": "BleepingComputer",
       "source_icon": "📰",
-      "title": "UK probes suspected AI-powered cyberattack on pensions department",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
       "points": 0,
-      "published": "2026-12-01T14:59:41-05:00"
+      "published": "2026-12-03T04:08:34-05:00"
     },
     {
-      "id": "bc-4154268739978850823",
+      "id": "bc-7039831194081073889",
       "source": "BleepingComputer",
       "source_icon": "📰",
-      "title": "Canada says AI-driven attack breached its export permit system",
-      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
       "points": 0,
-      "published": "2026-12-01T13:07:57-05:00"
+      "published": "2026-12-03T02:25:58-05:00"
     },
     {
-      "id": "bc-4858070290135724234",
+      "id": "bc-5975258612217145023",
       "source": "BleepingComputer",
       "source_icon": "📰",
-      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
       "points": 0,
-      "published": "2026-12-01T12:50:15-05:00"
+      "published": "2026-12-02T17:32:39-05:00"
     },
     {
-      "id": "bc-5809787926112676671",
+      "id": "bc-8913860541473804154",
       "source": "BleepingComputer",
       "source_icon": "📰",
-      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
       "points": 0,
-      "published": "2026-12-01T11:10:33-05:00"
+      "published": "2026-12-02T16:06:22-05:00"
     },
     {
-      "id": "bc-2795315682052391974",
+      "id": "bc-7497368582136603161",
       "source": "BleepingComputer",
       "source_icon": "📰",
-      "title": "Why the Service Desk Must Rethink Identity Verification",
-      "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "title": "New TZRat Android malware silently livestreams victims’ screens",
+      "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
       "points": 0,
-      "published": "2026-12-01T10:01:11-05:00"
+      "published": "2026-12-02T15:57:23-05:00"
     },
     {
-      "id": "bc-557340971316615949",
+      "id": "bc-969861182806917995",
       "source": "BleepingComputer",
       "source_icon": "📰",
-      "title": "Japan's largest power company JERA hacked, operations unaffected",
-      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
       "points": 0,
-      "published": "2026-12-01T09:18:36-05:00"
+      "published": "2026-12-02T14:30:57-05:00"
     },
     {
-      "id": "bc-6764008307564820751",
+      "id": "bc-5593415142621154234",
       "source": "BleepingComputer",
       "source_icon": "📰",
-      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
       "points": 0,
-      "published": "2026-12-01T08:08:08-05:00"
+      "published": "2026-12-02T14:28:48-05:00"
     },
     {
-      "id": "bc-3976055983253747020",
+      "id": "bc-6437511867005864342",
       "source": "BleepingComputer",
       "source_icon": "📰",
-      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
       "points": 0,
-      "published": "2026-12-01T06:56:28-05:00"
+      "published": "2026-12-02T12:18:56-05:00"
     },
     {
-      "id": "bc-4503242015337774318",
+      "id": "bc-8107524752891215388",
       "source": "BleepingComputer",
       "source_icon": "📰",
-      "title": "CISA warns of hackers using AI tools to target federal agencies",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "title": "pCloud confirms hackers accessed encrypted password vaults",
+      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
       "points": 0,
-      "published": "2026-12-01T05:47:28-05:00"
+      "published": "2026-12-02T11:06:23-05:00"
     },
     {
-      "id": "bc-1071724302297895471",
+      "id": "bc-8037735702319468519",
       "source": "BleepingComputer",
       "source_icon": "📰",
-      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+      "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
       "points": 0,
-      "published": "2026-12-01T02:00:00-05:00"
+      "published": "2026-12-02T08:05:42-05:00"
     },
     {
-      "id": "bc-2895707934979000076",
+      "id": "bc-4772073482516031064",
       "source": "BleepingComputer",
       "source_icon": "📰",
-      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "title": "HPE warns of hardcoded credentials in Networking COP platform",
+      "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
       "points": 0,
-      "published": "2026-11-30T18:16:29-05:00"
+      "published": "2026-12-02T06:31:04-05:00"
     },
     {
-      "id": "bc-8366351290509941959",
+      "id": "bc-6472707653838717376",
       "source": "BleepingComputer",
       "source_icon": "📰",
-      "title": "Turnitin confirms student data exposed in education platform breach",
-      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "title": "FBI warns of scammers impersonating European venture capitalists",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
       "points": 0,
-      "published": "2026-11-30T16:26:26-05:00"
+      "published": "2026-12-02T05:16:28-05:00"
     }
   ]
 }
