@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:04:54.155416+00:00",
+  "generated_at": "2026-12-04T09:22:35.971614+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,88 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-1204607122675914737",
+      "id": "bc-1956853029398668181",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Woolworths discloses data breach affecting 14 million Australians",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "points": 0,
+      "published": "2026-12-04T03:38:40-05:00"
+    },
+    {
+      "id": "bc-5622088660564619191",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "points": 0,
+      "published": "2026-12-04T02:37:14-05:00"
+    },
+    {
+      "id": "bc-6222408940561779172",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "points": 0,
+      "published": "2026-12-03T20:08:48-05:00"
+    },
+    {
+      "id": "bc-4469829064557881761",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+      "points": 0,
+      "published": "2026-12-03T17:14:03-05:00"
+    },
+    {
+      "id": "bc-4956261858083386854",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "points": 0,
+      "published": "2026-12-03T16:39:06-05:00"
+    },
+    {
+      "id": "bc-3230861015071441956",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "points": 0,
+      "published": "2026-12-03T16:04:26-05:00"
+    },
+    {
+      "id": "bc-6946155008300962253",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "points": 0,
+      "published": "2026-12-03T14:21:39-05:00"
+    },
+    {
+      "id": "bc-1836887266103742114",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+      "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+      "points": 0,
+      "published": "2026-12-03T10:01:11-05:00"
+    },
+    {
+      "id": "bc-3649162060392979321",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "points": 0,
+      "published": "2026-12-03T09:14:17-05:00"
+    },
+    {
+      "id": "bc-9000206488092391858",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
@@ -335,7 +416,7 @@
       "published": "2026-12-03T08:30:00-05:00"
     },
     {
-      "id": "bc-8466922532491763341",
+      "id": "bc-9001963068399011957",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "UK announces ransomware payment ban for public sector orgs",
@@ -344,7 +425,7 @@
       "published": "2026-12-03T06:33:14-05:00"
     },
     {
-      "id": "bc-6710207478283444195",
+      "id": "bc-3982278261840822967",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft: November Windows updates break Autodesk cloud sync",
@@ -353,7 +434,7 @@
       "published": "2026-12-03T05:20:08-05:00"
     },
     {
-      "id": "bc-3234592934220871704",
+      "id": "bc-8797029554915577737",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
@@ -362,7 +443,7 @@
       "published": "2026-12-03T04:08:34-05:00"
     },
     {
-      "id": "bc-7039831194081073889",
+      "id": "bc-7588442490250312062",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
@@ -371,94 +452,13 @@
       "published": "2026-12-03T02:25:58-05:00"
     },
     {
-      "id": "bc-5975258612217145023",
+      "id": "bc-722044240565754271",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
       "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
       "points": 0,
       "published": "2026-12-02T17:32:39-05:00"
-    },
-    {
-      "id": "bc-8913860541473804154",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-      "points": 0,
-      "published": "2026-12-02T16:06:22-05:00"
-    },
-    {
-      "id": "bc-7497368582136603161",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "New TZRat Android malware silently livestreams victims’ screens",
-      "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-      "points": 0,
-      "published": "2026-12-02T15:57:23-05:00"
-    },
-    {
-      "id": "bc-969861182806917995",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-      "points": 0,
-      "published": "2026-12-02T14:30:57-05:00"
-    },
-    {
-      "id": "bc-5593415142621154234",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Foxconn confirms security breach after hackers demand $15 million",
-      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-      "points": 0,
-      "published": "2026-12-02T14:28:48-05:00"
-    },
-    {
-      "id": "bc-6437511867005864342",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-      "points": 0,
-      "published": "2026-12-02T12:18:56-05:00"
-    },
-    {
-      "id": "bc-8107524752891215388",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "pCloud confirms hackers accessed encrypted password vaults",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-      "points": 0,
-      "published": "2026-12-02T11:06:23-05:00"
-    },
-    {
-      "id": "bc-8037735702319468519",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-      "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-      "points": 0,
-      "published": "2026-12-02T08:05:42-05:00"
-    },
-    {
-      "id": "bc-4772073482516031064",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "HPE warns of hardcoded credentials in Networking COP platform",
-      "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-      "points": 0,
-      "published": "2026-12-02T06:31:04-05:00"
-    },
-    {
-      "id": "bc-6472707653838717376",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "FBI warns of scammers impersonating European venture capitalists",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-      "points": 0,
-      "published": "2026-12-02T05:16:28-05:00"
     }
   ]
 }
