@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:22:35.971614+00:00",
+  "generated_at": "2026-12-04T20:02:11.269539+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,16 +326,79 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-1956853029398668181",
+      "id": "bc-194673079447640767",
       "source": "BleepingComputer",
       "source_icon": "📰",
-      "title": "Woolworths discloses data breach affecting 14 million Australians",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "points": 0,
+      "published": "2026-12-04T14:18:19-05:00"
+    },
+    {
+      "id": "bc-8707034274295172199",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "points": 0,
+      "published": "2026-12-04T13:09:49-05:00"
+    },
+    {
+      "id": "bc-5519586583668631943",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "points": 0,
+      "published": "2026-12-04T10:00:10-05:00"
+    },
+    {
+      "id": "bc-8470729188264247306",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "points": 0,
+      "published": "2026-12-04T09:15:23-05:00"
+    },
+    {
+      "id": "bc-5040254993123522044",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "points": 0,
+      "published": "2026-12-04T08:05:24-05:00"
+    },
+    {
+      "id": "bc-9165906317005513327",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "points": 0,
+      "published": "2026-12-04T05:50:25-05:00"
+    },
+    {
+      "id": "bc-3245233652643824484",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "points": 0,
+      "published": "2026-12-04T04:44:22-05:00"
+    },
+    {
+      "id": "bc-148540162989748463",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
       "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
       "points": 0,
       "published": "2026-12-04T03:38:40-05:00"
     },
     {
-      "id": "bc-5622088660564619191",
+      "id": "bc-5012474475512746704",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
@@ -344,7 +407,7 @@
       "published": "2026-12-04T02:37:14-05:00"
     },
     {
-      "id": "bc-6222408940561779172",
+      "id": "bc-3648560944767227718",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
@@ -353,7 +416,7 @@
       "published": "2026-12-03T20:08:48-05:00"
     },
     {
-      "id": "bc-4469829064557881761",
+      "id": "bc-1189212177514620833",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
@@ -362,7 +425,7 @@
       "published": "2026-12-03T17:14:03-05:00"
     },
     {
-      "id": "bc-4956261858083386854",
+      "id": "bc-2636732065433431053",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "American Bar Association battles AI-powered cyberattack",
@@ -371,7 +434,7 @@
       "published": "2026-12-03T16:39:06-05:00"
     },
     {
-      "id": "bc-3230861015071441956",
+      "id": "bc-3293022499060055300",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Critical vBulletin flaw lets attackers run commands without logging in",
@@ -380,7 +443,7 @@
       "published": "2026-12-03T16:04:26-05:00"
     },
     {
-      "id": "bc-6946155008300962253",
+      "id": "bc-5480831778186738200",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
@@ -389,76 +452,13 @@
       "published": "2026-12-03T14:21:39-05:00"
     },
     {
-      "id": "bc-1836887266103742114",
+      "id": "bc-916130197774633946",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
       "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
       "points": 0,
       "published": "2026-12-03T10:01:11-05:00"
-    },
-    {
-      "id": "bc-3649162060392979321",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "points": 0,
-      "published": "2026-12-03T09:14:17-05:00"
-    },
-    {
-      "id": "bc-9000206488092391858",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "points": 0,
-      "published": "2026-12-03T08:30:00-05:00"
-    },
-    {
-      "id": "bc-9001963068399011957",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "points": 0,
-      "published": "2026-12-03T06:33:14-05:00"
-    },
-    {
-      "id": "bc-3982278261840822967",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-      "points": 0,
-      "published": "2026-12-03T05:20:08-05:00"
-    },
-    {
-      "id": "bc-8797029554915577737",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-      "points": 0,
-      "published": "2026-12-03T04:08:34-05:00"
-    },
-    {
-      "id": "bc-7588442490250312062",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-      "points": 0,
-      "published": "2026-12-03T02:25:58-05:00"
-    },
-    {
-      "id": "bc-722044240565754271",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-      "points": 0,
-      "published": "2026-12-02T17:32:39-05:00"
     }
   ]
 }
