@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:03:52.878873+00:00",
+  "generated_at": "2026-12-05T14:52:09.698240+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,16 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-2853523483244181095",
+      "id": "bc-1867595732898567292",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "points": 0,
+      "published": "2026-12-05T09:10:19-05:00"
+    },
+    {
+      "id": "bc-321447536024696218",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "G.SKILL website hacked to distribute malware in software downloads",
@@ -335,7 +344,7 @@
       "published": "2026-12-04T16:56:42-05:00"
     },
     {
-      "id": "bc-2823726918067057071",
+      "id": "bc-6773249515136802402",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
@@ -344,7 +353,7 @@
       "published": "2026-12-04T14:18:19-05:00"
     },
     {
-      "id": "bc-2631513716013889883",
+      "id": "bc-4446433400557772452",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
@@ -353,7 +362,7 @@
       "published": "2026-12-04T13:09:49-05:00"
     },
     {
-      "id": "bc-164042769330271727",
+      "id": "bc-7875457393169135042",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
@@ -362,7 +371,7 @@
       "published": "2026-12-04T10:00:10-05:00"
     },
     {
-      "id": "bc-6110837421429463267",
+      "id": "bc-2875602142633696934",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
@@ -371,7 +380,7 @@
       "published": "2026-12-04T09:15:23-05:00"
     },
     {
-      "id": "bc-9161125154215070100",
+      "id": "bc-963656286067889730",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "OpenEMR healthcare software bugs exploited for credential theft",
@@ -380,7 +389,7 @@
       "published": "2026-12-04T08:05:24-05:00"
     },
     {
-      "id": "bc-4027328215181047160",
+      "id": "bc-1182458848158422527",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers now exploiting critical Veeam flaws patched in August",
@@ -389,7 +398,7 @@
       "published": "2026-12-04T05:50:25-05:00"
     },
     {
-      "id": "bc-8435077897215026697",
+      "id": "bc-1322562220595032284",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
@@ -398,7 +407,7 @@
       "published": "2026-12-04T04:44:22-05:00"
     },
     {
-      "id": "bc-5402626572160688847",
+      "id": "bc-4615903336205371492",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Woolworths discloses data breach affecting up to 14 million Australians",
@@ -407,7 +416,7 @@
       "published": "2026-12-04T03:38:40-05:00"
     },
     {
-      "id": "bc-6547525215842057992",
+      "id": "bc-4297348366776650454",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
@@ -416,7 +425,7 @@
       "published": "2026-12-04T02:37:14-05:00"
     },
     {
-      "id": "bc-6116172941672359668",
+      "id": "bc-4851948591124693619",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
@@ -425,7 +434,7 @@
       "published": "2026-12-03T20:08:48-05:00"
     },
     {
-      "id": "bc-852820936915906977",
+      "id": "bc-3097048197761557945",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
@@ -434,7 +443,7 @@
       "published": "2026-12-03T17:14:03-05:00"
     },
     {
-      "id": "bc-7853442168294457135",
+      "id": "bc-61984335642671408",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "American Bar Association battles AI-powered cyberattack",
@@ -443,22 +452,13 @@
       "published": "2026-12-03T16:39:06-05:00"
     },
     {
-      "id": "bc-8464123579050664285",
+      "id": "bc-7213586222937884864",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Critical vBulletin flaw lets attackers run commands without logging in",
       "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
       "points": 0,
       "published": "2026-12-03T16:04:26-05:00"
-    },
-    {
-      "id": "bc-3725461397601681369",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "points": 0,
-      "published": "2026-12-03T14:21:39-05:00"
     }
   ]
 }
