@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:35:27.667566+00:00",
+  "generated_at": "2026-12-06T04:44:18.914302+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,7 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-559750419122681668",
+      "id": "bc-3367484176267094367",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Mixpanel discloses new security breach impacting customers",
@@ -335,7 +335,7 @@
       "published": "2026-12-05T15:33:30-05:00"
     },
     {
-      "id": "bc-7282527734000765051",
+      "id": "bc-7471625937849561078",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
@@ -344,7 +344,7 @@
       "published": "2026-12-05T14:29:11-05:00"
     },
     {
-      "id": "bc-2552841175032947156",
+      "id": "bc-1052793378460436009",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "GL.iNet admits using reverse shells on routers during breach response",
@@ -353,7 +353,7 @@
       "published": "2026-12-05T10:05:15-05:00"
     },
     {
-      "id": "bc-3905587101157160915",
+      "id": "bc-2021098479169988634",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "CTM360: Fake Google Play and App Store pages push casino scams",
@@ -362,7 +362,7 @@
       "published": "2026-12-05T09:10:19-05:00"
     },
     {
-      "id": "bc-3096438343238621515",
+      "id": "bc-6089641736245976575",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "G.SKILL website hacked to distribute malware in software downloads",
@@ -371,7 +371,7 @@
       "published": "2026-12-04T16:56:42-05:00"
     },
     {
-      "id": "bc-359932089868588424",
+      "id": "bc-129243889011741817",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
@@ -380,7 +380,7 @@
       "published": "2026-12-04T14:18:19-05:00"
     },
     {
-      "id": "bc-6322622219801904850",
+      "id": "bc-207513894410353839",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
@@ -389,7 +389,7 @@
       "published": "2026-12-04T13:09:49-05:00"
     },
     {
-      "id": "bc-652489479014705760",
+      "id": "bc-3197569154016165400",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
@@ -398,7 +398,7 @@
       "published": "2026-12-04T10:00:10-05:00"
     },
     {
-      "id": "bc-1211764857643944367",
+      "id": "bc-6584868233444222155",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
@@ -407,7 +407,7 @@
       "published": "2026-12-04T09:15:23-05:00"
     },
     {
-      "id": "bc-7858148005726252737",
+      "id": "bc-4686927094392351918",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "OpenEMR healthcare software bugs exploited for credential theft",
@@ -416,7 +416,7 @@
       "published": "2026-12-04T08:05:24-05:00"
     },
     {
-      "id": "bc-64721017651824728",
+      "id": "bc-7017822978595795795",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers now exploiting critical Veeam flaws patched in August",
@@ -425,7 +425,7 @@
       "published": "2026-12-04T05:50:25-05:00"
     },
     {
-      "id": "bc-6077603750493321177",
+      "id": "bc-4723966878136106993",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
@@ -434,7 +434,7 @@
       "published": "2026-12-04T04:44:22-05:00"
     },
     {
-      "id": "bc-4020745855260924631",
+      "id": "bc-1521327256950548009",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Woolworths discloses data breach affecting up to 14 million Australians",
@@ -443,7 +443,7 @@
       "published": "2026-12-04T03:38:40-05:00"
     },
     {
-      "id": "bc-8849226870310514360",
+      "id": "bc-9195679327245837785",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
@@ -452,7 +452,7 @@
       "published": "2026-12-04T02:37:14-05:00"
     },
     {
-      "id": "bc-7859585918848801378",
+      "id": "bc-233224465563548987",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
