@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:02:15.088222+00:00",
+  "generated_at": "2026-12-07T17:49:15.808079+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,61 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-1877935669208110221",
+      "id": "bc-3345888629856370737",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "points": 0,
+      "published": "2026-12-07T10:00:10-05:00"
+    },
+    {
+      "id": "bc-1424446311798318115",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "points": 0,
+      "published": "2026-12-07T09:51:42-05:00"
+    },
+    {
+      "id": "bc-920186045833013909",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "points": 0,
+      "published": "2026-12-07T07:21:42-05:00"
+    },
+    {
+      "id": "bc-7682151316254757075",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "points": 0,
+      "published": "2026-12-07T06:18:27-05:00"
+    },
+    {
+      "id": "bc-1333408963089285141",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "points": 0,
+      "published": "2026-12-07T04:34:17-05:00"
+    },
+    {
+      "id": "bc-7543163838341244277",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "points": 0,
+      "published": "2026-12-07T03:30:41-05:00"
+    },
+    {
+      "id": "bc-5544667351238065981",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
@@ -335,7 +389,7 @@
       "published": "2026-12-06T16:27:55-05:00"
     },
     {
-      "id": "bc-4987196548834669784",
+      "id": "bc-6190413996427023911",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Liberty Mutual investigates data breach after hackers email customers  ",
@@ -344,7 +398,7 @@
       "published": "2026-12-06T16:01:30-05:00"
     },
     {
-      "id": "bc-308340011794857064",
+      "id": "bc-854069478854915183",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Principal Financial Group hit by cyberattack, takes systems offline",
@@ -353,7 +407,7 @@
       "published": "2026-12-06T13:36:49-05:00"
     },
     {
-      "id": "bc-2902558672542605608",
+      "id": "bc-4475477983430303180",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "FBI urges automated defenses against AI-powered cyberattacks",
@@ -362,7 +416,7 @@
       "published": "2026-12-06T12:23:14-05:00"
     },
     {
-      "id": "bc-137140655078026008",
+      "id": "bc-2232097552005981833",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Monash IVF data breach exposes fertility, patient data",
@@ -371,7 +425,7 @@
       "published": "2026-12-06T10:13:25-05:00"
     },
     {
-      "id": "bc-1820089754426964342",
+      "id": "bc-2640478205422201141",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Mixpanel discloses new security breach impacting customers",
@@ -380,7 +434,7 @@
       "published": "2026-12-05T15:33:30-05:00"
     },
     {
-      "id": "bc-2814633117723871089",
+      "id": "bc-8962634986760684862",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
@@ -389,7 +443,7 @@
       "published": "2026-12-05T14:29:11-05:00"
     },
     {
-      "id": "bc-9026548081452009268",
+      "id": "bc-5284261883084483112",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "GL.iNet admits using reverse shells on routers during breach response",
@@ -398,67 +452,13 @@
       "published": "2026-12-05T10:05:15-05:00"
     },
     {
-      "id": "bc-4953685893696518038",
+      "id": "bc-5937792620479664111",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "CTM360: Fake Google Play and App Store pages push casino scams",
       "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
       "points": 0,
       "published": "2026-12-05T09:10:19-05:00"
-    },
-    {
-      "id": "bc-8222634064970978762",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "points": 0,
-      "published": "2026-12-04T16:56:42-05:00"
-    },
-    {
-      "id": "bc-3611133995976336989",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "points": 0,
-      "published": "2026-12-04T14:18:19-05:00"
-    },
-    {
-      "id": "bc-1669282781740505713",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "points": 0,
-      "published": "2026-12-04T13:09:49-05:00"
-    },
-    {
-      "id": "bc-1728100049233235481",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "points": 0,
-      "published": "2026-12-04T10:00:10-05:00"
-    },
-    {
-      "id": "bc-5208647654495954676",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "points": 0,
-      "published": "2026-12-04T09:15:23-05:00"
-    },
-    {
-      "id": "bc-242118074197820150",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "points": 0,
-      "published": "2026-12-04T08:05:24-05:00"
     }
   ]
 }
