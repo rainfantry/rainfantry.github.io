@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:43:15.742930+00:00",
+  "generated_at": "2026-12-07T05:02:15.088222+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,7 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-8466117548591500691",
+      "id": "bc-1877935669208110221",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
@@ -335,7 +335,7 @@
       "published": "2026-12-06T16:27:55-05:00"
     },
     {
-      "id": "bc-5235513674614688980",
+      "id": "bc-4987196548834669784",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Liberty Mutual investigates data breach after hackers email customers  ",
@@ -344,7 +344,7 @@
       "published": "2026-12-06T16:01:30-05:00"
     },
     {
-      "id": "bc-5358603528487385163",
+      "id": "bc-308340011794857064",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Principal Financial Group hit by cyberattack, takes systems offline",
@@ -353,7 +353,7 @@
       "published": "2026-12-06T13:36:49-05:00"
     },
     {
-      "id": "bc-541335721112469356",
+      "id": "bc-2902558672542605608",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "FBI urges automated defenses against AI-powered cyberattacks",
@@ -362,7 +362,7 @@
       "published": "2026-12-06T12:23:14-05:00"
     },
     {
-      "id": "bc-7605717396529667644",
+      "id": "bc-137140655078026008",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Monash IVF data breach exposes fertility, patient data",
@@ -371,7 +371,7 @@
       "published": "2026-12-06T10:13:25-05:00"
     },
     {
-      "id": "bc-1007007179397718726",
+      "id": "bc-1820089754426964342",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Mixpanel discloses new security breach impacting customers",
@@ -380,7 +380,7 @@
       "published": "2026-12-05T15:33:30-05:00"
     },
     {
-      "id": "bc-8012095014824766753",
+      "id": "bc-2814633117723871089",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
@@ -389,7 +389,7 @@
       "published": "2026-12-05T14:29:11-05:00"
     },
     {
-      "id": "bc-3354582942551966435",
+      "id": "bc-9026548081452009268",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "GL.iNet admits using reverse shells on routers during breach response",
@@ -398,7 +398,7 @@
       "published": "2026-12-05T10:05:15-05:00"
     },
     {
-      "id": "bc-3055025190748110269",
+      "id": "bc-4953685893696518038",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "CTM360: Fake Google Play and App Store pages push casino scams",
@@ -407,7 +407,7 @@
       "published": "2026-12-05T09:10:19-05:00"
     },
     {
-      "id": "bc-1557637976471930164",
+      "id": "bc-8222634064970978762",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "G.SKILL website hacked to distribute malware in software downloads",
@@ -416,7 +416,7 @@
       "published": "2026-12-04T16:56:42-05:00"
     },
     {
-      "id": "bc-3557623255484047043",
+      "id": "bc-3611133995976336989",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
@@ -425,7 +425,7 @@
       "published": "2026-12-04T14:18:19-05:00"
     },
     {
-      "id": "bc-2751456047245176815",
+      "id": "bc-1669282781740505713",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
@@ -434,7 +434,7 @@
       "published": "2026-12-04T13:09:49-05:00"
     },
     {
-      "id": "bc-8202787760685972015",
+      "id": "bc-1728100049233235481",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
@@ -443,7 +443,7 @@
       "published": "2026-12-04T10:00:10-05:00"
     },
     {
-      "id": "bc-128931251765898756",
+      "id": "bc-5208647654495954676",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
@@ -452,7 +452,7 @@
       "published": "2026-12-04T09:15:23-05:00"
     },
     {
-      "id": "bc-2359285698569140630",
+      "id": "bc-242118074197820150",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "OpenEMR healthcare software bugs exploited for credential theft",
