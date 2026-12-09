@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:24:26.423468+00:00",
+  "generated_at": "2026-12-09T03:00:00.407092+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,88 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-1732288408288120396",
+      "id": "bc-2085476078371812534",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "points": 0,
+      "published": "2026-12-08T17:56:57-05:00"
+    },
+    {
+      "id": "bc-8413991258612000925",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "points": 0,
+      "published": "2026-12-08T17:26:09-05:00"
+    },
+    {
+      "id": "bc-7520823003571944776",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "points": 0,
+      "published": "2026-12-08T16:55:55-05:00"
+    },
+    {
+      "id": "bc-704318073904170502",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "points": 0,
+      "published": "2026-12-08T15:55:48-05:00"
+    },
+    {
+      "id": "bc-8034524102591611209",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+      "points": 0,
+      "published": "2026-12-08T14:55:16-05:00"
+    },
+    {
+      "id": "bc-677063603707260574",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Texas Workforce Commission down for days amid account hijack reports",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+      "points": 0,
+      "published": "2026-12-08T14:34:56-05:00"
+    },
+    {
+      "id": "bc-3598801660820138701",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days ",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "points": 0,
+      "published": "2026-12-08T14:03:53-05:00"
+    },
+    {
+      "id": "bc-3228142259553982096",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "New macOS malware hides remote access behind virtual display",
+      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+      "points": 0,
+      "published": "2026-12-08T13:55:03-05:00"
+    },
+    {
+      "id": "bc-6716657581547413522",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+      "points": 0,
+      "published": "2026-12-08T13:41:02-05:00"
+    },
+    {
+      "id": "bc-8377472669671879960",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Nestlé investigates cyberattack claimed by two hacking groups",
@@ -335,7 +416,7 @@
       "published": "2026-12-08T11:41:24-05:00"
     },
     {
-      "id": "bc-1718613658432458689",
+      "id": "bc-1369075644200658452",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
@@ -344,7 +425,7 @@
       "published": "2026-12-08T10:01:11-05:00"
     },
     {
-      "id": "bc-8593594123237017048",
+      "id": "bc-7024554902127111756",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
@@ -353,7 +434,7 @@
       "published": "2026-12-08T06:35:20-05:00"
     },
     {
-      "id": "bc-8972627228480801816",
+      "id": "bc-6646016997042750516",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Australia Post discloses data breach affecting 5 million customers",
@@ -362,7 +443,7 @@
       "published": "2026-12-08T04:57:06-05:00"
     },
     {
-      "id": "bc-903106034897633788",
+      "id": "bc-4108074467960383022",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Woolworths shuts down website, online shopping after new breach",
@@ -371,94 +452,13 @@
       "published": "2026-12-08T03:38:40-05:00"
     },
     {
-      "id": "bc-4191375050319002724",
+      "id": "bc-3096550026898539617",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
       "points": 0,
       "published": "2026-12-08T02:36:09-05:00"
-    },
-    {
-      "id": "bc-2769889979954697818",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "AARP takes systems offline over AI-related security concerns",
-      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-      "points": 0,
-      "published": "2026-12-07T20:25:53-05:00"
-    },
-    {
-      "id": "bc-1977616152577825482",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-      "points": 0,
-      "published": "2026-12-07T17:32:02-05:00"
-    },
-    {
-      "id": "bc-8724758223989051712",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-      "points": 0,
-      "published": "2026-12-07T17:15:18-05:00"
-    },
-    {
-      "id": "bc-4369440660156864868",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "LG Energy Solution cyberattack disrupts global production",
-      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-      "points": 0,
-      "published": "2026-12-07T15:30:40-05:00"
-    },
-    {
-      "id": "bc-5559453583798949287",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "HashiCorp GitHub breach exposes keys used to publish software",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-      "points": 0,
-      "published": "2026-12-07T13:25:28-05:00"
-    },
-    {
-      "id": "bc-5332132026462385726",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-      "points": 0,
-      "published": "2026-12-07T10:00:10-05:00"
-    },
-    {
-      "id": "bc-1842897403088568506",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "DoorDash hack allegedly exposed 274 million email addresses",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-      "points": 0,
-      "published": "2026-12-07T09:51:42-05:00"
-    },
-    {
-      "id": "bc-8431216532897577385",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "TeamViewer urges customers to patch max severity RCE chain",
-      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-      "points": 0,
-      "published": "2026-12-07T07:21:42-05:00"
-    },
-    {
-      "id": "bc-911999560045962066",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-      "points": 0,
-      "published": "2026-12-07T06:18:27-05:00"
     }
   ]
 }
