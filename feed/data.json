@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T19:37:36.423441+00:00",
-  "item_count": 38,
+  "generated_at": "2026-12-10T11:57:09.489725+00:00",
+  "item_count": 48,
   "sources": [
     "cisa_kev",
     "nvd",
@@ -209,6 +209,96 @@
       "published": "2022-05-03"
     },
     {
+      "id": "nvd-CVE-1999-0095",
+      "source": "NVD",
+      "source_icon": "🛡️",
+      "title": "CVE-1999-0095: The debug command in Sendmail is enabled, allowing attackers to execute commands as root.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-0095",
+      "points": 100,
+      "published": "1988-10-01T04:00:00.000"
+    },
+    {
+      "id": "nvd-CVE-1999-0082",
+      "source": "NVD",
+      "source_icon": "🛡️",
+      "title": "CVE-1999-0082: CWD ~root command in ftpd allows root access.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-0082",
+      "points": 100,
+      "published": "1988-11-11T05:00:00.000"
+    },
+    {
+      "id": "nvd-CVE-1999-1471",
+      "source": "NVD",
+      "source_icon": "🛡️",
+      "title": "CVE-1999-1471: Buffer overflow in passwd in BSD based operating systems 4.3 and earlier allows local users to gain root privileges by s...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-1471",
+      "points": 72,
+      "published": "1989-01-01T05:00:00.000"
+    },
+    {
+      "id": "nvd-CVE-1999-1122",
+      "source": "NVD",
+      "source_icon": "🛡️",
+      "title": "CVE-1999-1122: Vulnerability in restore in SunOS 4.0.3 and earlier allows local users to gain privileges.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-1122",
+      "points": 46,
+      "published": "1989-07-26T04:00:00.000"
+    },
+    {
+      "id": "nvd-CVE-1999-1467",
+      "source": "NVD",
+      "source_icon": "🛡️",
+      "title": "CVE-1999-1467: Vulnerability in rcp on SunOS 4.0.x allows remote attackers from trusted hosts to execute arbitrary commands as root, po...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-1467",
+      "points": 100,
+      "published": "1989-10-26T04:00:00.000"
+    },
+    {
+      "id": "nvd-CVE-1999-1506",
+      "source": "NVD",
+      "source_icon": "🛡️",
+      "title": "CVE-1999-1506: Vulnerability in SMI Sendmail 4.0 and earlier, on SunOS up to 4.0.3, allows remote attackers to access user bin.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-1506",
+      "points": 75,
+      "published": "1990-01-29T05:00:00.000"
+    },
+    {
+      "id": "nvd-CVE-1999-0084",
+      "source": "NVD",
+      "source_icon": "🛡️",
+      "title": "CVE-1999-0084: Certain NFS servers allow users to use mknod to gain privileges by creating a writable kmem device and setting the UID t...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-0084",
+      "points": 84,
+      "published": "1990-05-01T04:00:00.000"
+    },
+    {
+      "id": "nvd-CVE-2000-0388",
+      "source": "NVD",
+      "source_icon": "🛡️",
+      "title": "CVE-2000-0388: Buffer overflow in FreeBSD libmytinfo library allows local users to execute commands via a long TERMCAP environmental va...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2000-0388",
+      "points": 75,
+      "published": "1990-05-09T04:00:00.000"
+    },
+    {
+      "id": "nvd-CVE-1999-0209",
+      "source": "NVD",
+      "source_icon": "🛡️",
+      "title": "CVE-1999-0209: The SunView (SunTools) selection_svc facility allows remote users to read files.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-0209",
+      "points": 50,
+      "published": "1990-08-14T04:00:00.000"
+    },
+    {
+      "id": "nvd-CVE-1999-1198",
+      "source": "NVD",
+      "source_icon": "🛡️",
+      "title": "CVE-1999-1198: BuildDisk program on NeXT systems before 2.0 does not prompt users for the root password, which allows local users to ga...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-1198",
+      "points": 72,
+      "published": "1990-10-03T04:00:00.000"
+    },
+    {
       "id": "hn-48609231",
       "source": "Hacker News",
       "source_icon": "🔶",
@@ -236,7 +326,79 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-6178010586043368370",
+      "id": "bc-7444760460668517106",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft fixes printing issues triggered by security updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+      "points": 0,
+      "published": "2026-12-10T05:52:26-05:00"
+    },
+    {
+      "id": "bc-7111879846781750144",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+      "points": 0,
+      "published": "2026-12-10T04:44:22-05:00"
+    },
+    {
+      "id": "bc-4426922358772392172",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+      "points": 0,
+      "published": "2026-12-10T03:40:20-05:00"
+    },
+    {
+      "id": "bc-5224140021069487066",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+      "points": 0,
+      "published": "2026-12-10T03:01:11-05:00"
+    },
+    {
+      "id": "bc-4221198898741879517",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "points": 0,
+      "published": "2026-12-10T02:35:31-05:00"
+    },
+    {
+      "id": "bc-8677073760896951719",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+      "points": 0,
+      "published": "2026-12-09T18:05:10-05:00"
+    },
+    {
+      "id": "bc-5276878785872836151",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "points": 0,
+      "published": "2026-12-09T15:57:15-05:00"
+    },
+    {
+      "id": "bc-549440162647388129",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "points": 0,
+      "published": "2026-12-09T15:11:08-05:00"
+    },
+    {
+      "id": "bc-6201824037691275723",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
@@ -245,7 +407,7 @@
       "published": "2026-12-09T10:52:58-05:00"
     },
     {
-      "id": "bc-1108673110551355629",
+      "id": "bc-685192270293774856",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
@@ -254,7 +416,7 @@
       "published": "2026-12-09T10:01:11-05:00"
     },
     {
-      "id": "bc-2942931139055458404",
+      "id": "bc-8538392000029474600",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft resolves SQL Server issues caused by Windows updates",
@@ -263,7 +425,7 @@
       "published": "2026-12-09T06:56:28-05:00"
     },
     {
-      "id": "bc-3975215253811388769",
+      "id": "bc-1875009744824062761",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Emperador ransomware uses new SystemKiller tool to disable security",
@@ -272,7 +434,7 @@
       "published": "2026-12-09T06:00:00-05:00"
     },
     {
-      "id": "bc-7543304141378366348",
+      "id": "bc-3696602720583969001",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
@@ -281,7 +443,7 @@
       "published": "2026-12-09T05:50:25-05:00"
     },
     {
-      "id": "bc-4159460856799144086",
+      "id": "bc-1910856157726716661",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft fixes boot issues caused by recent Windows updates",
@@ -290,85 +452,13 @@
       "published": "2026-12-09T04:44:22-05:00"
     },
     {
-      "id": "bc-7316171629340530738",
+      "id": "bc-1124018147491670223",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
       "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
       "points": 0,
       "published": "2026-12-09T04:00:37-05:00"
-    },
-    {
-      "id": "bc-6914400623778037728",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-      "points": 0,
-      "published": "2026-12-09T03:25:38-05:00"
-    },
-    {
-      "id": "bc-7553763086730307785",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "points": 0,
-      "published": "2026-12-08T17:56:57-05:00"
-    },
-    {
-      "id": "bc-3070599337005878216",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "points": 0,
-      "published": "2026-12-08T17:26:09-05:00"
-    },
-    {
-      "id": "bc-2316730727659573351",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-      "points": 0,
-      "published": "2026-12-08T16:55:55-05:00"
-    },
-    {
-      "id": "bc-5710625666003923175",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-      "points": 0,
-      "published": "2026-12-08T15:55:48-05:00"
-    },
-    {
-      "id": "bc-1611269923485389752",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-      "points": 0,
-      "published": "2026-12-08T14:55:16-05:00"
-    },
-    {
-      "id": "bc-832276754739302181",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Texas Workforce Commission down for days amid account hijack reports",
-      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-      "points": 0,
-      "published": "2026-12-08T14:34:56-05:00"
-    },
-    {
-      "id": "bc-1704524066668341120",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days ",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-      "points": 0,
-      "published": "2026-12-08T14:03:53-05:00"
     }
   ]
 }
