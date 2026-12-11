@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:57:09.489725+00:00",
+  "generated_at": "2026-12-11T05:08:58.867569+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,88 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-7444760460668517106",
+      "id": "bc-7311444741548714205",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "points": 0,
+      "published": "2026-12-10T18:15:51-05:00"
+    },
+    {
+      "id": "bc-7942961389436543675",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+      "points": 0,
+      "published": "2026-12-10T17:37:40-05:00"
+    },
+    {
+      "id": "bc-3713509193421427917",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "points": 0,
+      "published": "2026-12-10T16:38:10-05:00"
+    },
+    {
+      "id": "bc-7827295687882240864",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "points": 0,
+      "published": "2026-12-10T15:18:19-05:00"
+    },
+    {
+      "id": "bc-890340369773102936",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+      "points": 0,
+      "published": "2026-12-10T14:39:59-05:00"
+    },
+    {
+      "id": "bc-765010709939482113",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+      "points": 0,
+      "published": "2026-12-10T12:28:06-05:00"
+    },
+    {
+      "id": "bc-6312708956035854584",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+      "points": 0,
+      "published": "2026-12-10T12:14:11-05:00"
+    },
+    {
+      "id": "bc-6536870285861540106",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Nestlé confirms cyberattack impacting customer, partner data",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+      "points": 0,
+      "published": "2026-12-10T09:04:41-05:00"
+    },
+    {
+      "id": "bc-6302679519839982272",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+      "points": 0,
+      "published": "2026-12-10T07:15:11-05:00"
+    },
+    {
+      "id": "bc-2987176732002159775",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft fixes printing issues triggered by security updates",
@@ -335,7 +416,7 @@
       "published": "2026-12-10T05:52:26-05:00"
     },
     {
-      "id": "bc-7111879846781750144",
+      "id": "bc-8039130309887943075",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
@@ -344,7 +425,7 @@
       "published": "2026-12-10T04:44:22-05:00"
     },
     {
-      "id": "bc-4426922358772392172",
+      "id": "bc-865619617828676297",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft confirms Bluetooth issues after December Windows updates",
@@ -353,7 +434,7 @@
       "published": "2026-12-10T03:40:20-05:00"
     },
     {
-      "id": "bc-5224140021069487066",
+      "id": "bc-4468998146934119247",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
@@ -362,7 +443,7 @@
       "published": "2026-12-10T03:01:11-05:00"
     },
     {
-      "id": "bc-4221198898741879517",
+      "id": "bc-4200155997188380707",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
@@ -371,94 +452,13 @@
       "published": "2026-12-10T02:35:31-05:00"
     },
     {
-      "id": "bc-8677073760896951719",
+      "id": "bc-8561925744911308620",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "HashiCorp confirms Terraform cloud breach, suspends services",
       "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
       "points": 0,
       "published": "2026-12-09T18:05:10-05:00"
-    },
-    {
-      "id": "bc-5276878785872836151",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "points": 0,
-      "published": "2026-12-09T15:57:15-05:00"
-    },
-    {
-      "id": "bc-549440162647388129",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-      "points": 0,
-      "published": "2026-12-09T15:11:08-05:00"
-    },
-    {
-      "id": "bc-6201824037691275723",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-      "points": 0,
-      "published": "2026-12-09T10:52:58-05:00"
-    },
-    {
-      "id": "bc-685192270293774856",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-      "points": 0,
-      "published": "2026-12-09T10:01:11-05:00"
-    },
-    {
-      "id": "bc-8538392000029474600",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-      "points": 0,
-      "published": "2026-12-09T06:56:28-05:00"
-    },
-    {
-      "id": "bc-1875009744824062761",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-      "points": 0,
-      "published": "2026-12-09T06:00:00-05:00"
-    },
-    {
-      "id": "bc-3696602720583969001",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-      "points": 0,
-      "published": "2026-12-09T05:50:25-05:00"
-    },
-    {
-      "id": "bc-1910856157726716661",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft fixes boot issues caused by recent Windows updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-      "points": 0,
-      "published": "2026-12-09T04:44:22-05:00"
-    },
-    {
-      "id": "bc-1124018147491670223",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-      "points": 0,
-      "published": "2026-12-09T04:00:37-05:00"
     }
   ]
 }
