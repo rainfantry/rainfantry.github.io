@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:08:58.867569+00:00",
+  "generated_at": "2026-12-11T22:37:46.615416+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,106 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-7311444741548714205",
+      "id": "bc-2426601772607213130",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "points": 0,
+      "published": "2026-12-11T15:16:48-05:00"
+    },
+    {
+      "id": "bc-7128677809861768524",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "points": 0,
+      "published": "2026-12-11T14:28:28-05:00"
+    },
+    {
+      "id": "bc-6893912916764541072",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "points": 0,
+      "published": "2026-12-11T13:20:25-05:00"
+    },
+    {
+      "id": "bc-3339060046679009221",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "points": 0,
+      "published": "2026-12-11T12:48:35-05:00"
+    },
+    {
+      "id": "bc-4024025820436188711",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "points": 0,
+      "published": "2026-12-11T12:30:58-05:00"
+    },
+    {
+      "id": "bc-7615753321947121343",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "points": 0,
+      "published": "2026-12-11T12:09:20-05:00"
+    },
+    {
+      "id": "bc-353201738920475812",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "points": 0,
+      "published": "2026-12-11T10:01:11-05:00"
+    },
+    {
+      "id": "bc-262044817157150546",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "points": 0,
+      "published": "2026-12-11T05:58:58-05:00"
+    },
+    {
+      "id": "bc-7836464607390685467",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "points": 0,
+      "published": "2026-12-11T04:34:17-05:00"
+    },
+    {
+      "id": "bc-6126235419832050962",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft confirms Windows Hello issues after December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+      "points": 0,
+      "published": "2026-12-11T03:23:15-05:00"
+    },
+    {
+      "id": "bc-4286620733019362187",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "points": 0,
+      "published": "2026-12-11T02:04:46-05:00"
+    },
+    {
+      "id": "bc-5965247629470034856",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
@@ -335,7 +434,7 @@
       "published": "2026-12-10T18:15:51-05:00"
     },
     {
-      "id": "bc-7942961389436543675",
+      "id": "bc-9060732087049282327",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
@@ -344,7 +443,7 @@
       "published": "2026-12-10T17:37:40-05:00"
     },
     {
-      "id": "bc-3713509193421427917",
+      "id": "bc-810711082137945395",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
@@ -353,112 +452,13 @@
       "published": "2026-12-10T16:38:10-05:00"
     },
     {
-      "id": "bc-7827295687882240864",
+      "id": "bc-5383604167811000425",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
       "points": 0,
       "published": "2026-12-10T15:18:19-05:00"
-    },
-    {
-      "id": "bc-890340369773102936",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-      "points": 0,
-      "published": "2026-12-10T14:39:59-05:00"
-    },
-    {
-      "id": "bc-765010709939482113",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-      "points": 0,
-      "published": "2026-12-10T12:28:06-05:00"
-    },
-    {
-      "id": "bc-6312708956035854584",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-      "points": 0,
-      "published": "2026-12-10T12:14:11-05:00"
-    },
-    {
-      "id": "bc-6536870285861540106",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Nestlé confirms cyberattack impacting customer, partner data",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-      "points": 0,
-      "published": "2026-12-10T09:04:41-05:00"
-    },
-    {
-      "id": "bc-6302679519839982272",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-      "points": 0,
-      "published": "2026-12-10T07:15:11-05:00"
-    },
-    {
-      "id": "bc-2987176732002159775",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft fixes printing issues triggered by security updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-      "points": 0,
-      "published": "2026-12-10T05:52:26-05:00"
-    },
-    {
-      "id": "bc-8039130309887943075",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-      "points": 0,
-      "published": "2026-12-10T04:44:22-05:00"
-    },
-    {
-      "id": "bc-865619617828676297",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-      "points": 0,
-      "published": "2026-12-10T03:40:20-05:00"
-    },
-    {
-      "id": "bc-4468998146934119247",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-      "points": 0,
-      "published": "2026-12-10T03:01:11-05:00"
-    },
-    {
-      "id": "bc-4200155997188380707",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-      "points": 0,
-      "published": "2026-12-10T02:35:31-05:00"
-    },
-    {
-      "id": "bc-8561925744911308620",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-      "points": 0,
-      "published": "2026-12-09T18:05:10-05:00"
     }
   ]
 }
