@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:11:09.255975+00:00",
+  "generated_at": "2026-12-14T02:51:47.287433+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,16 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-7665124613705590693",
+      "id": "bc-1309374308174767354",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "points": 0,
+      "published": "2026-12-13T10:26:13-05:00"
+    },
+    {
+      "id": "bc-1888920912221393560",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "EVE Online data breach exposes players' real-world identities",
@@ -335,7 +344,7 @@
       "published": "2026-12-12T12:50:56-05:00"
     },
     {
-      "id": "bc-335409925895742347",
+      "id": "bc-7229536645650291304",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
@@ -344,7 +353,7 @@
       "published": "2026-12-12T10:16:54-05:00"
     },
     {
-      "id": "bc-8101870803497867295",
+      "id": "bc-796148475055105886",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
@@ -353,7 +362,7 @@
       "published": "2026-12-12T09:10:19-05:00"
     },
     {
-      "id": "bc-1856811291521923932",
+      "id": "bc-3213054126334685957",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
@@ -362,7 +371,7 @@
       "published": "2026-12-11T15:16:48-05:00"
     },
     {
-      "id": "bc-5238826509716678661",
+      "id": "bc-2355510351801288479",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
@@ -371,7 +380,7 @@
       "published": "2026-12-11T14:28:28-05:00"
     },
     {
-      "id": "bc-8275355637108529367",
+      "id": "bc-6755310372182818527",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Czech government shuts down IT systems to contain cyberattack",
@@ -380,7 +389,7 @@
       "published": "2026-12-11T13:20:25-05:00"
     },
     {
-      "id": "bc-6323358561595787703",
+      "id": "bc-7783387484160445216",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Unpatched critical orjson Python library flaws allow code execution",
@@ -389,7 +398,7 @@
       "published": "2026-12-11T12:48:35-05:00"
     },
     {
-      "id": "bc-8159631483531682754",
+      "id": "bc-7234537740455871455",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "FL Studio tells users 'please update' to fix code execution flaw",
@@ -398,7 +407,7 @@
       "published": "2026-12-11T12:30:58-05:00"
     },
     {
-      "id": "bc-5833187961035388020",
+      "id": "bc-5766823073477538566",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
@@ -407,7 +416,7 @@
       "published": "2026-12-11T12:09:20-05:00"
     },
     {
-      "id": "bc-3476966153527195816",
+      "id": "bc-4773460820822196204",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
@@ -416,7 +425,7 @@
       "published": "2026-12-11T10:01:11-05:00"
     },
     {
-      "id": "bc-7471278537351363090",
+      "id": "bc-5076174945437831662",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "GitHub says hackers breached 4,300 internal repos in May incident",
@@ -425,7 +434,7 @@
       "published": "2026-12-11T05:58:58-05:00"
     },
     {
-      "id": "bc-3396135205475820867",
+      "id": "bc-7398558123550212236",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
@@ -434,7 +443,7 @@
       "published": "2026-12-11T04:34:17-05:00"
     },
     {
-      "id": "bc-8243652878140576818",
+      "id": "bc-3431429182485713851",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft confirms Windows Hello issues after December updates",
@@ -443,22 +452,13 @@
       "published": "2026-12-11T03:23:15-05:00"
     },
     {
-      "id": "bc-6254511354387185417",
+      "id": "bc-3919745523808352293",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
       "points": 0,
       "published": "2026-12-11T02:04:46-05:00"
-    },
-    {
-      "id": "bc-5746492522341704538",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-      "points": 0,
-      "published": "2026-12-10T18:15:51-05:00"
     }
   ]
 }
