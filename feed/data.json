@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:51:47.287433+00:00",
+  "generated_at": "2026-12-14T23:49:15.122766+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,97 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-1309374308174767354",
+      "id": "bc-6899304159777354120",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "points": 0,
+      "published": "2026-12-14T16:56:54-05:00"
+    },
+    {
+      "id": "bc-4748802424931317402",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "points": 0,
+      "published": "2026-12-14T15:59:49-05:00"
+    },
+    {
+      "id": "bc-6523486728874980402",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "points": 0,
+      "published": "2026-12-14T14:32:22-05:00"
+    },
+    {
+      "id": "bc-5158522678529556170",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "points": 0,
+      "published": "2026-12-14T11:36:17-05:00"
+    },
+    {
+      "id": "bc-4806804262581713896",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Backup is now a security control: Building the 2027 MSP stack",
+      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+      "points": 0,
+      "published": "2026-12-14T10:01:11-05:00"
+    },
+    {
+      "id": "bc-1769530908030974271",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "points": 0,
+      "published": "2026-12-14T09:04:56-05:00"
+    },
+    {
+      "id": "bc-2936050708714812945",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+      "points": 0,
+      "published": "2026-12-14T07:53:26-05:00"
+    },
+    {
+      "id": "bc-3309376212372563760",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "points": 0,
+      "published": "2026-12-14T06:46:23-05:00"
+    },
+    {
+      "id": "bc-5909363133946023786",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "points": 0,
+      "published": "2026-12-14T05:40:07-05:00"
+    },
+    {
+      "id": "bc-3467122910437113503",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+      "points": 0,
+      "published": "2026-12-14T03:44:29-05:00"
+    },
+    {
+      "id": "bc-2482381952338835973",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
@@ -335,7 +425,7 @@
       "published": "2026-12-13T10:26:13-05:00"
     },
     {
-      "id": "bc-1888920912221393560",
+      "id": "bc-872022886921860590",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "EVE Online data breach exposes players' real-world identities",
@@ -344,7 +434,7 @@
       "published": "2026-12-12T12:50:56-05:00"
     },
     {
-      "id": "bc-7229536645650291304",
+      "id": "bc-5356258269493466972",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
@@ -353,7 +443,7 @@
       "published": "2026-12-12T10:16:54-05:00"
     },
     {
-      "id": "bc-796148475055105886",
+      "id": "bc-1897078213650577448",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
@@ -362,103 +452,13 @@
       "published": "2026-12-12T09:10:19-05:00"
     },
     {
-      "id": "bc-3213054126334685957",
+      "id": "bc-7829760605619426755",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
       "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
       "points": 0,
       "published": "2026-12-11T15:16:48-05:00"
-    },
-    {
-      "id": "bc-2355510351801288479",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-      "points": 0,
-      "published": "2026-12-11T14:28:28-05:00"
-    },
-    {
-      "id": "bc-6755310372182818527",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Czech government shuts down IT systems to contain cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-      "points": 0,
-      "published": "2026-12-11T13:20:25-05:00"
-    },
-    {
-      "id": "bc-7783387484160445216",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Unpatched critical orjson Python library flaws allow code execution",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "points": 0,
-      "published": "2026-12-11T12:48:35-05:00"
-    },
-    {
-      "id": "bc-7234537740455871455",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "FL Studio tells users 'please update' to fix code execution flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-      "points": 0,
-      "published": "2026-12-11T12:30:58-05:00"
-    },
-    {
-      "id": "bc-5766823073477538566",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "points": 0,
-      "published": "2026-12-11T12:09:20-05:00"
-    },
-    {
-      "id": "bc-4773460820822196204",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-      "points": 0,
-      "published": "2026-12-11T10:01:11-05:00"
-    },
-    {
-      "id": "bc-5076174945437831662",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "points": 0,
-      "published": "2026-12-11T05:58:58-05:00"
-    },
-    {
-      "id": "bc-7398558123550212236",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "points": 0,
-      "published": "2026-12-11T04:34:17-05:00"
-    },
-    {
-      "id": "bc-3431429182485713851",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft confirms Windows Hello issues after December updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-      "points": 0,
-      "published": "2026-12-11T03:23:15-05:00"
-    },
-    {
-      "id": "bc-3919745523808352293",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-      "points": 0,
-      "published": "2026-12-11T02:04:46-05:00"
     }
   ]
 }
