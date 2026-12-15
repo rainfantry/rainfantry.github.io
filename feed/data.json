@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:49:15.122766+00:00",
+  "generated_at": "2026-12-15T17:29:50.726640+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,79 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-6899304159777354120",
+      "id": "bc-8349261619676727502",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "points": 0,
+      "published": "2026-12-15T11:18:25-05:00"
+    },
+    {
+      "id": "bc-6093077014550213507",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "points": 0,
+      "published": "2026-12-15T11:00:30-05:00"
+    },
+    {
+      "id": "bc-5133537290597143783",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "points": 0,
+      "published": "2026-12-15T10:01:11-05:00"
+    },
+    {
+      "id": "bc-3679319887942961332",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "points": 0,
+      "published": "2026-12-15T06:14:19-05:00"
+    },
+    {
+      "id": "bc-7348670945274168270",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "points": 0,
+      "published": "2026-12-15T04:54:27-05:00"
+    },
+    {
+      "id": "bc-821086802146511588",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "points": 0,
+      "published": "2026-12-15T03:55:30-05:00"
+    },
+    {
+      "id": "bc-7679589421509686635",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "points": 0,
+      "published": "2026-12-15T03:47:51-05:00"
+    },
+    {
+      "id": "bc-8570495311952024570",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "points": 0,
+      "published": "2026-12-15T02:29:12-05:00"
+    },
+    {
+      "id": "bc-5672827996834991041",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
@@ -335,7 +407,7 @@
       "published": "2026-12-14T16:56:54-05:00"
     },
     {
-      "id": "bc-4748802424931317402",
+      "id": "bc-9006861639347558209",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Official Windows Mailbird installer compromised to push malware",
@@ -344,7 +416,7 @@
       "published": "2026-12-14T15:59:49-05:00"
     },
     {
-      "id": "bc-6523486728874980402",
+      "id": "bc-4278944555474086263",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
@@ -353,7 +425,7 @@
       "published": "2026-12-14T14:32:22-05:00"
     },
     {
-      "id": "bc-5158522678529556170",
+      "id": "bc-1657726872809720115",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
@@ -362,7 +434,7 @@
       "published": "2026-12-14T11:36:17-05:00"
     },
     {
-      "id": "bc-4806804262581713896",
+      "id": "bc-7491209451841904872",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Backup is now a security control: Building the 2027 MSP stack",
@@ -371,7 +443,7 @@
       "published": "2026-12-14T10:01:11-05:00"
     },
     {
-      "id": "bc-1769530908030974271",
+      "id": "bc-1363607143320182718",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
@@ -380,85 +452,13 @@
       "published": "2026-12-14T09:04:56-05:00"
     },
     {
-      "id": "bc-2936050708714812945",
+      "id": "bc-826951752552374367",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft: Windows Server 2016 reaches end of support next month",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
       "points": 0,
       "published": "2026-12-14T07:53:26-05:00"
-    },
-    {
-      "id": "bc-3309376212372563760",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft says December security updates may fail on some PCs",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-      "points": 0,
-      "published": "2026-12-14T06:46:23-05:00"
-    },
-    {
-      "id": "bc-5909363133946023786",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Deloitte discloses data breach affecting employee payroll info",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-      "points": 0,
-      "published": "2026-12-14T05:40:07-05:00"
-    },
-    {
-      "id": "bc-3467122910437113503",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-      "points": 0,
-      "published": "2026-12-14T03:44:29-05:00"
-    },
-    {
-      "id": "bc-2482381952338835973",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-      "points": 0,
-      "published": "2026-12-13T10:26:13-05:00"
-    },
-    {
-      "id": "bc-872022886921860590",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-      "points": 0,
-      "published": "2026-12-12T12:50:56-05:00"
-    },
-    {
-      "id": "bc-5356258269493466972",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "points": 0,
-      "published": "2026-12-12T10:16:54-05:00"
-    },
-    {
-      "id": "bc-1897078213650577448",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-      "points": 0,
-      "published": "2026-12-12T09:10:19-05:00"
-    },
-    {
-      "id": "bc-7829760605619426755",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-      "points": 0,
-      "published": "2026-12-11T15:16:48-05:00"
     }
   ]
 }
