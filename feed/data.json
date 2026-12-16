@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:29:50.726640+00:00",
+  "generated_at": "2026-12-16T08:14:18.321985+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,16 +326,43 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-8349261619676727502",
+      "id": "bc-2153691166341874424",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+      "points": 0,
+      "published": "2026-12-16T02:19:18-05:00"
+    },
+    {
+      "id": "bc-3421958757198385658",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "points": 0,
+      "published": "2026-12-15T15:53:52-05:00"
+    },
+    {
+      "id": "bc-3354220358174332383",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "points": 0,
+      "published": "2026-12-15T15:00:03-05:00"
+    },
+    {
+      "id": "bc-7450983132918331919",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
       "points": 0,
       "published": "2026-12-15T11:18:25-05:00"
     },
     {
-      "id": "bc-6093077014550213507",
+      "id": "bc-1161169042007252730",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Trend Micro discloses data breach after NemesIIS attacks",
@@ -344,7 +371,7 @@
       "published": "2026-12-15T11:00:30-05:00"
     },
     {
-      "id": "bc-5133537290597143783",
+      "id": "bc-8057439536755487311",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Cloud security: Credentials can be rotated, but trust can't",
@@ -353,7 +380,7 @@
       "published": "2026-12-15T10:01:11-05:00"
     },
     {
-      "id": "bc-3679319887942961332",
+      "id": "bc-7606011812647926280",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Woolworths reports $180 million sales loss after cyberattacks",
@@ -362,7 +389,7 @@
       "published": "2026-12-15T06:14:19-05:00"
     },
     {
-      "id": "bc-7348670945274168270",
+      "id": "bc-2670473426874811207",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
@@ -371,7 +398,7 @@
       "published": "2026-12-15T04:54:27-05:00"
     },
     {
-      "id": "bc-821086802146511588",
+      "id": "bc-6182371307195703058",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
@@ -380,7 +407,7 @@
       "published": "2026-12-15T03:55:30-05:00"
     },
     {
-      "id": "bc-7679589421509686635",
+      "id": "bc-2826149830284641026",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
@@ -389,7 +416,7 @@
       "published": "2026-12-15T03:47:51-05:00"
     },
     {
-      "id": "bc-8570495311952024570",
+      "id": "bc-7044077886353242101",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Barnes & Noble discloses data breach exposing customer info",
@@ -398,7 +425,7 @@
       "published": "2026-12-15T02:29:12-05:00"
     },
     {
-      "id": "bc-5672827996834991041",
+      "id": "bc-2664093786631945452",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
@@ -407,7 +434,7 @@
       "published": "2026-12-14T16:56:54-05:00"
     },
     {
-      "id": "bc-9006861639347558209",
+      "id": "bc-3096622325374722641",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Official Windows Mailbird installer compromised to push malware",
@@ -416,7 +443,7 @@
       "published": "2026-12-14T15:59:49-05:00"
     },
     {
-      "id": "bc-4278944555474086263",
+      "id": "bc-6681085446882823283",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
@@ -425,40 +452,13 @@
       "published": "2026-12-14T14:32:22-05:00"
     },
     {
-      "id": "bc-1657726872809720115",
+      "id": "bc-8668736215148704728",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
       "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
       "points": 0,
       "published": "2026-12-14T11:36:17-05:00"
-    },
-    {
-      "id": "bc-7491209451841904872",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Backup is now a security control: Building the 2027 MSP stack",
-      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-      "points": 0,
-      "published": "2026-12-14T10:01:11-05:00"
-    },
-    {
-      "id": "bc-1363607143320182718",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-      "points": 0,
-      "published": "2026-12-14T09:04:56-05:00"
-    },
-    {
-      "id": "bc-826951752552374367",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-      "points": 0,
-      "published": "2026-12-14T07:53:26-05:00"
     }
   ]
 }
