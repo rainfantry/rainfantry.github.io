@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:14:18.321985+00:00",
+  "generated_at": "2026-12-16T20:32:46.814275+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,88 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-2153691166341874424",
+      "id": "bc-4711916166662676968",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "points": 0,
+      "published": "2026-12-16T14:04:36-05:00"
+    },
+    {
+      "id": "bc-5941075988523363536",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "points": 0,
+      "published": "2026-12-16T13:15:05-05:00"
+    },
+    {
+      "id": "bc-568446885159188283",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "points": 0,
+      "published": "2026-12-16T11:46:07-05:00"
+    },
+    {
+      "id": "bc-258965360305663737",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "points": 0,
+      "published": "2026-12-16T10:28:51-05:00"
+    },
+    {
+      "id": "bc-2527350903204313699",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "points": 0,
+      "published": "2026-12-16T10:00:10-05:00"
+    },
+    {
+      "id": "bc-8130022580748859034",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+      "points": 0,
+      "published": "2026-12-16T08:01:09-05:00"
+    },
+    {
+      "id": "bc-6843583577375132705",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft fixes Windows Hello issues caused by December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+      "points": 0,
+      "published": "2026-12-16T05:54:04-05:00"
+    },
+    {
+      "id": "bc-6747104313112817390",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+      "points": 0,
+      "published": "2026-12-16T04:34:00-05:00"
+    },
+    {
+      "id": "bc-3720663471565137070",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "points": 0,
+      "published": "2026-12-16T03:29:14-05:00"
+    },
+    {
+      "id": "bc-894494023407092020",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Insurance giant MetLife discloses breach of groups benefits portals",
@@ -335,7 +416,7 @@
       "published": "2026-12-16T02:19:18-05:00"
     },
     {
-      "id": "bc-3421958757198385658",
+      "id": "bc-5029356769656379090",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
@@ -344,7 +425,7 @@
       "published": "2026-12-15T15:53:52-05:00"
     },
     {
-      "id": "bc-3354220358174332383",
+      "id": "bc-1022080532893401048",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
@@ -353,7 +434,7 @@
       "published": "2026-12-15T15:00:03-05:00"
     },
     {
-      "id": "bc-7450983132918331919",
+      "id": "bc-7864733124304143322",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
@@ -362,7 +443,7 @@
       "published": "2026-12-15T11:18:25-05:00"
     },
     {
-      "id": "bc-1161169042007252730",
+      "id": "bc-3193775071519932065",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Trend Micro discloses data breach after NemesIIS attacks",
@@ -371,94 +452,13 @@
       "published": "2026-12-15T11:00:30-05:00"
     },
     {
-      "id": "bc-8057439536755487311",
+      "id": "bc-9214804638311166558",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Cloud security: Credentials can be rotated, but trust can't",
       "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
       "points": 0,
       "published": "2026-12-15T10:01:11-05:00"
-    },
-    {
-      "id": "bc-7606011812647926280",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-      "points": 0,
-      "published": "2026-12-15T06:14:19-05:00"
-    },
-    {
-      "id": "bc-2670473426874811207",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-      "points": 0,
-      "published": "2026-12-15T04:54:27-05:00"
-    },
-    {
-      "id": "bc-6182371307195703058",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "points": 0,
-      "published": "2026-12-15T03:55:30-05:00"
-    },
-    {
-      "id": "bc-2826149830284641026",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-      "points": 0,
-      "published": "2026-12-15T03:47:51-05:00"
-    },
-    {
-      "id": "bc-7044077886353242101",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Barnes & Noble discloses data breach exposing customer info",
-      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-      "points": 0,
-      "published": "2026-12-15T02:29:12-05:00"
-    },
-    {
-      "id": "bc-2664093786631945452",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-      "points": 0,
-      "published": "2026-12-14T16:56:54-05:00"
-    },
-    {
-      "id": "bc-3096622325374722641",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-      "points": 0,
-      "published": "2026-12-14T15:59:49-05:00"
-    },
-    {
-      "id": "bc-6681085446882823283",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-      "points": 0,
-      "published": "2026-12-14T14:32:22-05:00"
-    },
-    {
-      "id": "bc-8668736215148704728",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-      "points": 0,
-      "published": "2026-12-14T11:36:17-05:00"
     }
   ]
 }
