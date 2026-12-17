@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:49:47.628159+00:00",
+  "generated_at": "2026-12-17T12:02:15.205489+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,25 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-8607877289931488859",
+      "id": "bc-874750730068138022",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "points": 0,
+      "published": "2026-12-17T06:19:46-05:00"
+    },
+    {
+      "id": "bc-76229736071675339",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "points": 0,
+      "published": "2026-12-17T05:00:00-05:00"
+    },
+    {
+      "id": "bc-7661511267382130647",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -335,7 +353,7 @@
       "published": "2026-12-16T20:34:34-05:00"
     },
     {
-      "id": "bc-7044105139533286704",
+      "id": "bc-528375069874137702",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
@@ -344,7 +362,7 @@
       "published": "2026-12-16T17:32:21-05:00"
     },
     {
-      "id": "bc-8281387940218173582",
+      "id": "bc-3434377932892670793",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hostelworld data breach exposes guest bookings, contact details",
@@ -353,7 +371,7 @@
       "published": "2026-12-16T16:37:40-05:00"
     },
     {
-      "id": "bc-7117149240196500165",
+      "id": "bc-5831330617219685834",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Resy dining reservation service taken offline after security incident",
@@ -362,7 +380,7 @@
       "published": "2026-12-16T15:46:03-05:00"
     },
     {
-      "id": "bc-1210569474334360662",
+      "id": "bc-3306530093399800825",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
@@ -371,7 +389,7 @@
       "published": "2026-12-16T15:42:34-05:00"
     },
     {
-      "id": "bc-2611377324790659019",
+      "id": "bc-529785710482459776",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
@@ -380,7 +398,7 @@
       "published": "2026-12-16T14:04:36-05:00"
     },
     {
-      "id": "bc-897990343895031251",
+      "id": "bc-3699822925065793182",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
@@ -389,7 +407,7 @@
       "published": "2026-12-16T13:15:05-05:00"
     },
     {
-      "id": "bc-2367340641503258754",
+      "id": "bc-1560364473098058130",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
@@ -398,7 +416,7 @@
       "published": "2026-12-16T11:46:07-05:00"
     },
     {
-      "id": "bc-8516751653132590259",
+      "id": "bc-8446082800542820259",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
@@ -407,7 +425,7 @@
       "published": "2026-12-16T10:28:51-05:00"
     },
     {
-      "id": "bc-7093763932449588624",
+      "id": "bc-3125461661925281197",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
@@ -416,7 +434,7 @@
       "published": "2026-12-16T10:00:10-05:00"
     },
     {
-      "id": "bc-608586844265064469",
+      "id": "bc-8864689544168698649",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Webinar: How browser-based attacks bypass traditional security defenses",
@@ -425,7 +443,7 @@
       "published": "2026-12-16T08:01:09-05:00"
     },
     {
-      "id": "bc-4383184360480168040",
+      "id": "bc-1308260236503886922",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft fixes Windows Hello issues caused by December updates",
@@ -434,31 +452,13 @@
       "published": "2026-12-16T05:54:04-05:00"
     },
     {
-      "id": "bc-1014458518970316893",
+      "id": "bc-2666764478631970824",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Allstate blames service disruptions on AI-driven cyberattacks",
       "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
       "points": 0,
       "published": "2026-12-16T04:34:00-05:00"
-    },
-    {
-      "id": "bc-3441232498666565515",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-      "points": 0,
-      "published": "2026-12-16T03:29:14-05:00"
-    },
-    {
-      "id": "bc-6354219851117422683",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-      "points": 0,
-      "published": "2026-12-16T02:19:18-05:00"
     }
   ]
 }
