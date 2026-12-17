@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:02:15.205489+00:00",
+  "generated_at": "2026-12-17T21:36:49.863265+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,88 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-874750730068138022",
+      "id": "bc-5347585822840369849",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "points": 0,
+      "published": "2026-12-17T15:19:23-05:00"
+    },
+    {
+      "id": "bc-5751185064487892437",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "points": 0,
+      "published": "2026-12-17T14:24:00-05:00"
+    },
+    {
+      "id": "bc-6389297217251002507",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "points": 0,
+      "published": "2026-12-17T12:32:37-05:00"
+    },
+    {
+      "id": "bc-8058581550173972167",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "points": 0,
+      "published": "2026-12-17T11:38:25-05:00"
+    },
+    {
+      "id": "bc-3133011362442774083",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "points": 0,
+      "published": "2026-12-17T10:29:51-05:00"
+    },
+    {
+      "id": "bc-5963670334619304349",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware   ",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "points": 0,
+      "published": "2026-12-17T10:01:11-05:00"
+    },
+    {
+      "id": "bc-8039832262559660833",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "points": 0,
+      "published": "2026-12-17T09:27:54-05:00"
+    },
+    {
+      "id": "bc-3486959463116562891",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "points": 0,
+      "published": "2026-12-17T08:24:48-05:00"
+    },
+    {
+      "id": "bc-6167033195717263684",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "points": 0,
+      "published": "2026-12-17T07:21:42-05:00"
+    },
+    {
+      "id": "bc-224468558415156301",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
@@ -335,7 +416,7 @@
       "published": "2026-12-17T06:19:46-05:00"
     },
     {
-      "id": "bc-76229736071675339",
+      "id": "bc-2374549221723720263",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New GhostBroker Android malware uses 133 exploits to root devices",
@@ -344,7 +425,7 @@
       "published": "2026-12-17T05:00:00-05:00"
     },
     {
-      "id": "bc-7661511267382130647",
+      "id": "bc-1525764437041963562",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -353,7 +434,7 @@
       "published": "2026-12-16T20:34:34-05:00"
     },
     {
-      "id": "bc-528375069874137702",
+      "id": "bc-8419830580637089537",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
@@ -362,7 +443,7 @@
       "published": "2026-12-16T17:32:21-05:00"
     },
     {
-      "id": "bc-3434377932892670793",
+      "id": "bc-4424011112093951293",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hostelworld data breach exposes guest bookings, contact details",
@@ -371,94 +452,13 @@
       "published": "2026-12-16T16:37:40-05:00"
     },
     {
-      "id": "bc-5831330617219685834",
+      "id": "bc-3330271972697119903",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Resy dining reservation service taken offline after security incident",
       "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
       "points": 0,
       "published": "2026-12-16T15:46:03-05:00"
-    },
-    {
-      "id": "bc-3306530093399800825",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "points": 0,
-      "published": "2026-12-16T15:42:34-05:00"
-    },
-    {
-      "id": "bc-529785710482459776",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "points": 0,
-      "published": "2026-12-16T14:04:36-05:00"
-    },
-    {
-      "id": "bc-3699822925065793182",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "points": 0,
-      "published": "2026-12-16T13:15:05-05:00"
-    },
-    {
-      "id": "bc-1560364473098058130",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-      "points": 0,
-      "published": "2026-12-16T11:46:07-05:00"
-    },
-    {
-      "id": "bc-8446082800542820259",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "points": 0,
-      "published": "2026-12-16T10:28:51-05:00"
-    },
-    {
-      "id": "bc-3125461661925281197",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "points": 0,
-      "published": "2026-12-16T10:00:10-05:00"
-    },
-    {
-      "id": "bc-8864689544168698649",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-      "points": 0,
-      "published": "2026-12-16T08:01:09-05:00"
-    },
-    {
-      "id": "bc-1308260236503886922",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-      "points": 0,
-      "published": "2026-12-16T05:54:04-05:00"
-    },
-    {
-      "id": "bc-2666764478631970824",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-      "points": 0,
-      "published": "2026-12-16T04:34:00-05:00"
     }
   ]
 }
