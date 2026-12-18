@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:36:49.863265+00:00",
+  "generated_at": "2026-12-18T03:04:37.814714+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,7 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-5347585822840369849",
+      "id": "bc-2114702512121199667",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -335,7 +335,7 @@
       "published": "2026-12-17T15:19:23-05:00"
     },
     {
-      "id": "bc-5751185064487892437",
+      "id": "bc-301081074588151937",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Redis suffers security breach exposing customer database backups",
@@ -344,7 +344,7 @@
       "published": "2026-12-17T14:24:00-05:00"
     },
     {
-      "id": "bc-6389297217251002507",
+      "id": "bc-7555504247618465816",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Germany sends Android device alerts to Keenadu malware victims",
@@ -353,7 +353,7 @@
       "published": "2026-12-17T12:32:37-05:00"
     },
     {
-      "id": "bc-8058581550173972167",
+      "id": "bc-1214633145571760433",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "PHP fixes two critical RCE flaws in Apache mod_php",
@@ -362,7 +362,7 @@
       "published": "2026-12-17T11:38:25-05:00"
     },
     {
-      "id": "bc-3133011362442774083",
+      "id": "bc-406928054656391539",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
@@ -371,7 +371,7 @@
       "published": "2026-12-17T10:29:51-05:00"
     },
     {
-      "id": "bc-5963670334619304349",
+      "id": "bc-3637027561605159303",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "NemesIIS exploitation: From reconnaissance to ransomware   ",
@@ -380,7 +380,7 @@
       "published": "2026-12-17T10:01:11-05:00"
     },
     {
-      "id": "bc-8039832262559660833",
+      "id": "bc-2565146368306815973",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
@@ -389,7 +389,7 @@
       "published": "2026-12-17T09:27:54-05:00"
     },
     {
-      "id": "bc-3486959463116562891",
+      "id": "bc-2698872225668013152",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "TikTok fined $2 bilion in Europe over addictive design",
@@ -398,7 +398,7 @@
       "published": "2026-12-17T08:24:48-05:00"
     },
     {
-      "id": "bc-6167033195717263684",
+      "id": "bc-7064541352356320022",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
@@ -407,7 +407,7 @@
       "published": "2026-12-17T07:21:42-05:00"
     },
     {
-      "id": "bc-224468558415156301",
+      "id": "bc-2140959955245102820",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
@@ -416,7 +416,7 @@
       "published": "2026-12-17T06:19:46-05:00"
     },
     {
-      "id": "bc-2374549221723720263",
+      "id": "bc-7605038159171016926",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New GhostBroker Android malware uses 133 exploits to root devices",
@@ -425,7 +425,7 @@
       "published": "2026-12-17T05:00:00-05:00"
     },
     {
-      "id": "bc-1525764437041963562",
+      "id": "bc-4697474440617261996",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -434,7 +434,7 @@
       "published": "2026-12-16T20:34:34-05:00"
     },
     {
-      "id": "bc-8419830580637089537",
+      "id": "bc-1399655078146954964",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
@@ -443,7 +443,7 @@
       "published": "2026-12-16T17:32:21-05:00"
     },
     {
-      "id": "bc-4424011112093951293",
+      "id": "bc-7722518505765457276",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hostelworld data breach exposes guest bookings, contact details",
@@ -452,7 +452,7 @@
       "published": "2026-12-16T16:37:40-05:00"
     },
     {
-      "id": "bc-3330271972697119903",
+      "id": "bc-6846121286857133530",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Resy dining reservation service taken offline after security incident",
