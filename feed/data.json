@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:04:37.814714+00:00",
+  "generated_at": "2026-12-18T11:44:18.690883+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,43 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-2114702512121199667",
+      "id": "bc-6770700671622139444",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "points": 0,
+      "published": "2026-12-18T06:24:48-05:00"
+    },
+    {
+      "id": "bc-4746661769859067495",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "points": 0,
+      "published": "2026-12-18T05:20:40-05:00"
+    },
+    {
+      "id": "bc-3297723216236000881",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "points": 0,
+      "published": "2026-12-18T04:16:32-05:00"
+    },
+    {
+      "id": "bc-2822773827041561783",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "1Password links November security breach to fake job interview",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "points": 0,
+      "published": "2026-12-18T03:13:51-05:00"
+    },
+    {
+      "id": "bc-2142432191142510935",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -335,7 +371,7 @@
       "published": "2026-12-17T15:19:23-05:00"
     },
     {
-      "id": "bc-301081074588151937",
+      "id": "bc-9013621321473982120",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Redis suffers security breach exposing customer database backups",
@@ -344,7 +380,7 @@
       "published": "2026-12-17T14:24:00-05:00"
     },
     {
-      "id": "bc-7555504247618465816",
+      "id": "bc-5193604363987585386",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Germany sends Android device alerts to Keenadu malware victims",
@@ -353,7 +389,7 @@
       "published": "2026-12-17T12:32:37-05:00"
     },
     {
-      "id": "bc-1214633145571760433",
+      "id": "bc-5843736305041384318",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "PHP fixes two critical RCE flaws in Apache mod_php",
@@ -362,7 +398,7 @@
       "published": "2026-12-17T11:38:25-05:00"
     },
     {
-      "id": "bc-406928054656391539",
+      "id": "bc-2438185774244880840",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
@@ -371,7 +407,7 @@
       "published": "2026-12-17T10:29:51-05:00"
     },
     {
-      "id": "bc-3637027561605159303",
+      "id": "bc-507654448889074873",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "NemesIIS exploitation: From reconnaissance to ransomware   ",
@@ -380,7 +416,7 @@
       "published": "2026-12-17T10:01:11-05:00"
     },
     {
-      "id": "bc-2565146368306815973",
+      "id": "bc-4896282608619478376",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
@@ -389,7 +425,7 @@
       "published": "2026-12-17T09:27:54-05:00"
     },
     {
-      "id": "bc-2698872225668013152",
+      "id": "bc-6364591366919367387",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "TikTok fined $2 bilion in Europe over addictive design",
@@ -398,7 +434,7 @@
       "published": "2026-12-17T08:24:48-05:00"
     },
     {
-      "id": "bc-7064541352356320022",
+      "id": "bc-444220869174332743",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
@@ -407,7 +443,7 @@
       "published": "2026-12-17T07:21:42-05:00"
     },
     {
-      "id": "bc-2140959955245102820",
+      "id": "bc-7231073590730774946",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
@@ -416,49 +452,13 @@
       "published": "2026-12-17T06:19:46-05:00"
     },
     {
-      "id": "bc-7605038159171016926",
+      "id": "bc-4188340979234938908",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New GhostBroker Android malware uses 133 exploits to root devices",
       "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
       "points": 0,
       "published": "2026-12-17T05:00:00-05:00"
-    },
-    {
-      "id": "bc-4697474440617261996",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "points": 0,
-      "published": "2026-12-16T20:34:34-05:00"
-    },
-    {
-      "id": "bc-1399655078146954964",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "points": 0,
-      "published": "2026-12-16T17:32:21-05:00"
-    },
-    {
-      "id": "bc-7722518505765457276",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "points": 0,
-      "published": "2026-12-16T16:37:40-05:00"
-    },
-    {
-      "id": "bc-6846121286857133530",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Resy dining reservation service taken offline after security incident",
-      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-      "points": 0,
-      "published": "2026-12-16T15:46:03-05:00"
     }
   ]
 }
