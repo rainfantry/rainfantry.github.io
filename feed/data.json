@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:24:38.875059+00:00",
+  "generated_at": "2026-12-19T02:59:07.328911+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,16 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-5497064248959401758",
+      "id": "bc-7810351822748886724",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "points": 0,
+      "published": "2026-12-18T17:41:27-05:00"
+    },
+    {
+      "id": "bc-8382331118403448513",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "FreshBooks takes accounting platform offline after security threat",
@@ -335,7 +344,7 @@
       "published": "2026-12-18T16:11:31-05:00"
     },
     {
-      "id": "bc-1501553067448407134",
+      "id": "bc-6810863275580326066",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
@@ -344,7 +353,7 @@
       "published": "2026-12-18T15:12:09-05:00"
     },
     {
-      "id": "bc-1511518989788443005",
+      "id": "bc-6854881964819139072",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Side-channel attack could leak 1Password vault data to any site",
@@ -353,7 +362,7 @@
       "published": "2026-12-18T14:54:51-05:00"
     },
     {
-      "id": "bc-7621104356322812114",
+      "id": "bc-7825397320030630364",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Chatbots Are Your Frontline and Your Biggest Risk",
@@ -362,7 +371,7 @@
       "published": "2026-12-18T10:00:10-05:00"
     },
     {
-      "id": "bc-147225711181506203",
+      "id": "bc-5178793070210621063",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
@@ -371,7 +380,7 @@
       "published": "2026-12-18T06:24:48-05:00"
     },
     {
-      "id": "bc-3396355470173553259",
+      "id": "bc-1463637114673302726",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Deloitte data breach exposed info of nearly 390,000 employees",
@@ -380,7 +389,7 @@
       "published": "2026-12-18T05:20:40-05:00"
     },
     {
-      "id": "bc-6111656069581183715",
+      "id": "bc-3760866030006857244",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
@@ -389,7 +398,7 @@
       "published": "2026-12-18T04:16:32-05:00"
     },
     {
-      "id": "bc-5756642247527916360",
+      "id": "bc-3524491440264723347",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "1Password links November security breach to fake job interview",
@@ -398,7 +407,7 @@
       "published": "2026-12-18T03:13:51-05:00"
     },
     {
-      "id": "bc-2937522554283819970",
+      "id": "bc-2478795186449876275",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -407,7 +416,7 @@
       "published": "2026-12-17T15:19:23-05:00"
     },
     {
-      "id": "bc-1706779818255704125",
+      "id": "bc-8703801828658371009",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Redis suffers security breach exposing customer database backups",
@@ -416,7 +425,7 @@
       "published": "2026-12-17T14:24:00-05:00"
     },
     {
-      "id": "bc-6651515782434128022",
+      "id": "bc-2775599669974782249",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Germany sends Android device alerts to Keenadu malware victims",
@@ -425,7 +434,7 @@
       "published": "2026-12-17T12:32:37-05:00"
     },
     {
-      "id": "bc-4512627534545491303",
+      "id": "bc-2695347745716126163",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "PHP fixes two critical RCE flaws in Apache mod_php",
@@ -434,7 +443,7 @@
       "published": "2026-12-17T11:38:25-05:00"
     },
     {
-      "id": "bc-6261804973034008469",
+      "id": "bc-5739097215212661171",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
@@ -443,22 +452,13 @@
       "published": "2026-12-17T10:29:51-05:00"
     },
     {
-      "id": "bc-3509471402452456019",
+      "id": "bc-6592956200684029631",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "NemesIIS exploitation: From reconnaissance to ransomware   ",
       "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
       "points": 0,
       "published": "2026-12-17T10:01:11-05:00"
-    },
-    {
-      "id": "bc-5401583442514286957",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-      "points": 0,
-      "published": "2026-12-17T09:27:54-05:00"
     }
   ]
 }
