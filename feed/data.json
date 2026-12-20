@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:44:35.323214+00:00",
+  "generated_at": "2026-12-20T11:21:03.384965+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,7 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-5846718525616317987",
+      "id": "bc-5828198008584879224",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
@@ -335,7 +335,7 @@
       "published": "2026-12-19T10:26:32-05:00"
     },
     {
-      "id": "bc-3107653551792784996",
+      "id": "bc-4825650618712301235",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
@@ -344,7 +344,7 @@
       "published": "2026-12-19T10:17:34-05:00"
     },
     {
-      "id": "bc-353317396779008854",
+      "id": "bc-6963291887672900844",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -353,7 +353,7 @@
       "published": "2026-12-18T17:41:27-05:00"
     },
     {
-      "id": "bc-611776008720230688",
+      "id": "bc-153387874622249253",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "FreshBooks takes accounting platform offline after security threat",
@@ -362,7 +362,7 @@
       "published": "2026-12-18T16:11:31-05:00"
     },
     {
-      "id": "bc-173585925877205472",
+      "id": "bc-9115093635483988588",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
@@ -371,7 +371,7 @@
       "published": "2026-12-18T15:12:09-05:00"
     },
     {
-      "id": "bc-1507681859342198669",
+      "id": "bc-8970872788431165069",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Side-channel attack could leak 1Password vault data to any site",
@@ -380,7 +380,7 @@
       "published": "2026-12-18T14:54:51-05:00"
     },
     {
-      "id": "bc-3720894829260741229",
+      "id": "bc-2929035260087882318",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Chatbots Are Your Frontline and Your Biggest Risk",
@@ -389,7 +389,7 @@
       "published": "2026-12-18T10:00:10-05:00"
     },
     {
-      "id": "bc-15351440873794344",
+      "id": "bc-4413170519957813443",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
@@ -398,7 +398,7 @@
       "published": "2026-12-18T06:24:48-05:00"
     },
     {
-      "id": "bc-8899432617831435608",
+      "id": "bc-4714215574530380453",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Deloitte data breach exposed info of nearly 390,000 employees",
@@ -407,7 +407,7 @@
       "published": "2026-12-18T05:20:40-05:00"
     },
     {
-      "id": "bc-575332032532437826",
+      "id": "bc-5495253377971931836",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
@@ -416,7 +416,7 @@
       "published": "2026-12-18T04:16:32-05:00"
     },
     {
-      "id": "bc-6917028503338507481",
+      "id": "bc-6781948775033356141",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "1Password links November security breach to fake job interview",
@@ -425,7 +425,7 @@
       "published": "2026-12-18T03:13:51-05:00"
     },
     {
-      "id": "bc-8986062422842552761",
+      "id": "bc-3160262542651191900",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -434,7 +434,7 @@
       "published": "2026-12-17T15:19:23-05:00"
     },
     {
-      "id": "bc-2674641173708106095",
+      "id": "bc-8429748417113146990",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Redis suffers security breach exposing customer database backups",
@@ -443,7 +443,7 @@
       "published": "2026-12-17T14:24:00-05:00"
     },
     {
-      "id": "bc-2692132429460539329",
+      "id": "bc-8135400735182483207",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Germany sends Android device alerts to Keenadu malware victims",
@@ -452,7 +452,7 @@
       "published": "2026-12-17T12:32:37-05:00"
     },
     {
-      "id": "bc-7135469566023908744",
+      "id": "bc-7017056678714684029",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "PHP fixes two critical RCE flaws in Apache mod_php",
