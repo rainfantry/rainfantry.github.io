@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:59:43.543878+00:00",
+  "generated_at": "2026-12-21T13:45:52.571877+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,34 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-8864007493981399125",
+      "id": "bc-685451956939715844",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "points": 0,
+      "published": "2026-12-21T07:56:24-05:00"
+    },
+    {
+      "id": "bc-2374488762220494658",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "European railway operator Eurostar discloses data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "points": 0,
+      "published": "2026-12-21T06:38:02-05:00"
+    },
+    {
+      "id": "bc-4294064622681086012",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "points": 0,
+      "published": "2026-12-20T22:53:54-05:00"
+    },
+    {
+      "id": "bc-1234115746771752346",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
@@ -335,7 +362,7 @@
       "published": "2026-12-20T10:26:44-05:00"
     },
     {
-      "id": "bc-7718754768051724322",
+      "id": "bc-1437389571278978307",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
@@ -344,7 +371,7 @@
       "published": "2026-12-19T10:26:32-05:00"
     },
     {
-      "id": "bc-1399847508408743665",
+      "id": "bc-7582807985050383343",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
@@ -353,7 +380,7 @@
       "published": "2026-12-19T10:17:34-05:00"
     },
     {
-      "id": "bc-8283467735240139743",
+      "id": "bc-654382363219293589",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -362,7 +389,7 @@
       "published": "2026-12-18T17:41:27-05:00"
     },
     {
-      "id": "bc-2206260729870915457",
+      "id": "bc-4367377993599592147",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "FreshBooks takes accounting platform offline after security threat",
@@ -371,7 +398,7 @@
       "published": "2026-12-18T16:11:31-05:00"
     },
     {
-      "id": "bc-2537395148525646576",
+      "id": "bc-61707626183099072",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
@@ -380,7 +407,7 @@
       "published": "2026-12-18T15:12:09-05:00"
     },
     {
-      "id": "bc-1475191658443000064",
+      "id": "bc-6850840779128788216",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Side-channel attack could leak 1Password vault data to any site",
@@ -389,7 +416,7 @@
       "published": "2026-12-18T14:54:51-05:00"
     },
     {
-      "id": "bc-4336729825597991853",
+      "id": "bc-7340054212427912623",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Chatbots Are Your Frontline and Your Biggest Risk",
@@ -398,7 +425,7 @@
       "published": "2026-12-18T10:00:10-05:00"
     },
     {
-      "id": "bc-2282675486461206996",
+      "id": "bc-3049923734226061488",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
@@ -407,7 +434,7 @@
       "published": "2026-12-18T06:24:48-05:00"
     },
     {
-      "id": "bc-5739636058158364601",
+      "id": "bc-6248453844680821537",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Deloitte data breach exposed info of nearly 390,000 employees",
@@ -416,7 +443,7 @@
       "published": "2026-12-18T05:20:40-05:00"
     },
     {
-      "id": "bc-5665556555908723040",
+      "id": "bc-6031214615941731205",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
@@ -425,40 +452,13 @@
       "published": "2026-12-18T04:16:32-05:00"
     },
     {
-      "id": "bc-6796995395079285993",
+      "id": "bc-8157139573781297697",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "1Password links November security breach to fake job interview",
       "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
       "points": 0,
       "published": "2026-12-18T03:13:51-05:00"
-    },
-    {
-      "id": "bc-724292594396290622",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "points": 0,
-      "published": "2026-12-17T15:19:23-05:00"
-    },
-    {
-      "id": "bc-7123896257246909057",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Redis suffers security breach exposing customer database backups",
-      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "points": 0,
-      "published": "2026-12-17T14:24:00-05:00"
-    },
-    {
-      "id": "bc-4361340351845301492",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-      "points": 0,
-      "published": "2026-12-17T12:32:37-05:00"
     }
   ]
 }
