@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:45:52.571877+00:00",
+  "generated_at": "2026-12-21T23:53:39.432603+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,61 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-685451956939715844",
+      "id": "bc-1788061217462259332",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "points": 0,
+      "published": "2026-12-21T18:00:16-05:00"
+    },
+    {
+      "id": "bc-6167168209116562134",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "points": 0,
+      "published": "2026-12-21T16:02:55-05:00"
+    },
+    {
+      "id": "bc-6151352486071822538",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "points": 0,
+      "published": "2026-12-21T14:02:59-05:00"
+    },
+    {
+      "id": "bc-7805822880707584506",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "points": 0,
+      "published": "2026-12-21T11:01:21-05:00"
+    },
+    {
+      "id": "bc-4733498222198017322",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "points": 0,
+      "published": "2026-12-21T10:26:55-05:00"
+    },
+    {
+      "id": "bc-7487149858639797081",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "points": 0,
+      "published": "2026-12-21T10:01:11-05:00"
+    },
+    {
+      "id": "bc-2229162135903399499",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Nestlé data breach exposed information of 1 million accounts",
@@ -335,7 +389,7 @@
       "published": "2026-12-21T07:56:24-05:00"
     },
     {
-      "id": "bc-2374488762220494658",
+      "id": "bc-7838039941294368969",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "European railway operator Eurostar discloses data breach",
@@ -344,7 +398,7 @@
       "published": "2026-12-21T06:38:02-05:00"
     },
     {
-      "id": "bc-4294064622681086012",
+      "id": "bc-7977434133300691434",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
@@ -353,7 +407,7 @@
       "published": "2026-12-20T22:53:54-05:00"
     },
     {
-      "id": "bc-1234115746771752346",
+      "id": "bc-2500057779504497539",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
@@ -362,7 +416,7 @@
       "published": "2026-12-20T10:26:44-05:00"
     },
     {
-      "id": "bc-1437389571278978307",
+      "id": "bc-7166386834775683937",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
@@ -371,7 +425,7 @@
       "published": "2026-12-19T10:26:32-05:00"
     },
     {
-      "id": "bc-7582807985050383343",
+      "id": "bc-34328730219256370",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
@@ -380,7 +434,7 @@
       "published": "2026-12-19T10:17:34-05:00"
     },
     {
-      "id": "bc-654382363219293589",
+      "id": "bc-2278590037353529057",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -389,7 +443,7 @@
       "published": "2026-12-18T17:41:27-05:00"
     },
     {
-      "id": "bc-4367377993599592147",
+      "id": "bc-2269638463710617287",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "FreshBooks takes accounting platform offline after security threat",
@@ -398,67 +452,13 @@
       "published": "2026-12-18T16:11:31-05:00"
     },
     {
-      "id": "bc-61707626183099072",
+      "id": "bc-1250218843597973568",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
       "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
       "points": 0,
       "published": "2026-12-18T15:12:09-05:00"
-    },
-    {
-      "id": "bc-6850840779128788216",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "points": 0,
-      "published": "2026-12-18T14:54:51-05:00"
-    },
-    {
-      "id": "bc-7340054212427912623",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "points": 0,
-      "published": "2026-12-18T10:00:10-05:00"
-    },
-    {
-      "id": "bc-3049923734226061488",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "points": 0,
-      "published": "2026-12-18T06:24:48-05:00"
-    },
-    {
-      "id": "bc-6248453844680821537",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "points": 0,
-      "published": "2026-12-18T05:20:40-05:00"
-    },
-    {
-      "id": "bc-6031214615941731205",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "points": 0,
-      "published": "2026-12-18T04:16:32-05:00"
-    },
-    {
-      "id": "bc-8157139573781297697",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "1Password links November security breach to fake job interview",
-      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "points": 0,
-      "published": "2026-12-18T03:13:51-05:00"
     }
   ]
 }
