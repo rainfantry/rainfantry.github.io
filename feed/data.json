@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:08:50.114682+00:00",
+  "generated_at": "2026-12-22T22:36:19.197039+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,52 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-7993539324421219184",
+      "id": "bc-2695060043897401561",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "points": 0,
+      "published": "2026-12-22T17:32:06-05:00"
+    },
+    {
+      "id": "bc-5050163937054565576",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "points": 0,
+      "published": "2026-12-22T16:25:12-05:00"
+    },
+    {
+      "id": "bc-1581857219698530994",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "points": 0,
+      "published": "2026-12-22T13:50:58-05:00"
+    },
+    {
+      "id": "bc-2088789453213399230",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "points": 0,
+      "published": "2026-12-22T11:32:08-05:00"
+    },
+    {
+      "id": "bc-5536234619880074427",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "points": 0,
+      "published": "2026-12-22T10:36:47-05:00"
+    },
+    {
+      "id": "bc-7480677529212613381",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Archetyp dark web marketplace admin gets nine years in prison",
@@ -335,7 +380,7 @@
       "published": "2026-12-22T07:17:34-05:00"
     },
     {
-      "id": "bc-4110615299655444730",
+      "id": "bc-6948934161307565719",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
@@ -344,7 +389,7 @@
       "published": "2026-12-22T06:11:31-05:00"
     },
     {
-      "id": "bc-7701208900517222058",
+      "id": "bc-5115060712118955191",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
@@ -353,7 +398,7 @@
       "published": "2026-12-22T05:05:05-05:00"
     },
     {
-      "id": "bc-8944069534357362595",
+      "id": "bc-8999579730786483944",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
@@ -362,7 +407,7 @@
       "published": "2026-12-22T04:01:11-05:00"
     },
     {
-      "id": "bc-7064791544876344304",
+      "id": "bc-881930778802987112",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Yazio data breach exposes personal data of 26.5 million users",
@@ -371,7 +416,7 @@
       "published": "2026-12-21T18:00:16-05:00"
     },
     {
-      "id": "bc-749004913382223688",
+      "id": "bc-7658548438872881113",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
@@ -380,7 +425,7 @@
       "published": "2026-12-21T16:02:55-05:00"
     },
     {
-      "id": "bc-7057188410712594188",
+      "id": "bc-4994307991569848110",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
@@ -389,7 +434,7 @@
       "published": "2026-12-21T14:02:59-05:00"
     },
     {
-      "id": "bc-2463918629026210502",
+      "id": "bc-2271120203949017269",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "LastPass warns of new phishing attacks targeting master passwords",
@@ -398,7 +443,7 @@
       "published": "2026-12-21T11:01:21-05:00"
     },
     {
-      "id": "bc-3465812892616177095",
+      "id": "bc-3307674207964547010",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Coinbase discloses vendor data breach exposing KYC verification info",
@@ -407,58 +452,13 @@
       "published": "2026-12-21T10:26:55-05:00"
     },
     {
-      "id": "bc-6661352099958732869",
+      "id": "bc-3936056970398319841",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
       "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
       "points": 0,
       "published": "2026-12-21T10:01:11-05:00"
-    },
-    {
-      "id": "bc-2264212561161935386",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Nestlé data breach exposed information of 1 million accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-      "points": 0,
-      "published": "2026-12-21T07:56:24-05:00"
-    },
-    {
-      "id": "bc-6713033086369694361",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "European railway operator Eurostar discloses data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-      "points": 0,
-      "published": "2026-12-21T06:38:02-05:00"
-    },
-    {
-      "id": "bc-5269430082286790969",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-      "points": 0,
-      "published": "2026-12-20T22:53:54-05:00"
-    },
-    {
-      "id": "bc-5749564475725027076",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-      "points": 0,
-      "published": "2026-12-20T10:26:44-05:00"
-    },
-    {
-      "id": "bc-5920763891455187099",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "points": 0,
-      "published": "2026-12-19T10:26:32-05:00"
     }
   ]
 }
