@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:53:39.432603+00:00",
+  "generated_at": "2026-12-22T04:45:38.341432+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,7 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-1788061217462259332",
+      "id": "bc-216550012954142750",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Yazio data breach exposes personal data of 26.5 million users",
@@ -335,7 +335,7 @@
       "published": "2026-12-21T18:00:16-05:00"
     },
     {
-      "id": "bc-6167168209116562134",
+      "id": "bc-5735196448892818489",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
@@ -344,7 +344,7 @@
       "published": "2026-12-21T16:02:55-05:00"
     },
     {
-      "id": "bc-6151352486071822538",
+      "id": "bc-4713973296629465930",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
@@ -353,7 +353,7 @@
       "published": "2026-12-21T14:02:59-05:00"
     },
     {
-      "id": "bc-7805822880707584506",
+      "id": "bc-6376565522417202050",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "LastPass warns of new phishing attacks targeting master passwords",
@@ -362,7 +362,7 @@
       "published": "2026-12-21T11:01:21-05:00"
     },
     {
-      "id": "bc-4733498222198017322",
+      "id": "bc-7344827135988735661",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Coinbase discloses vendor data breach exposing KYC verification info",
@@ -371,7 +371,7 @@
       "published": "2026-12-21T10:26:55-05:00"
     },
     {
-      "id": "bc-7487149858639797081",
+      "id": "bc-5599557402216494823",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
@@ -380,7 +380,7 @@
       "published": "2026-12-21T10:01:11-05:00"
     },
     {
-      "id": "bc-2229162135903399499",
+      "id": "bc-9176948215782771019",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Nestlé data breach exposed information of 1 million accounts",
@@ -389,7 +389,7 @@
       "published": "2026-12-21T07:56:24-05:00"
     },
     {
-      "id": "bc-7838039941294368969",
+      "id": "bc-175345562795216074",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "European railway operator Eurostar discloses data breach",
@@ -398,7 +398,7 @@
       "published": "2026-12-21T06:38:02-05:00"
     },
     {
-      "id": "bc-7977434133300691434",
+      "id": "bc-3148709206888917827",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
@@ -407,7 +407,7 @@
       "published": "2026-12-20T22:53:54-05:00"
     },
     {
-      "id": "bc-2500057779504497539",
+      "id": "bc-292213643580765184",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
@@ -416,7 +416,7 @@
       "published": "2026-12-20T10:26:44-05:00"
     },
     {
-      "id": "bc-7166386834775683937",
+      "id": "bc-559426079329252546",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
@@ -425,7 +425,7 @@
       "published": "2026-12-19T10:26:32-05:00"
     },
     {
-      "id": "bc-34328730219256370",
+      "id": "bc-4228349589704343343",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
@@ -434,7 +434,7 @@
       "published": "2026-12-19T10:17:34-05:00"
     },
     {
-      "id": "bc-2278590037353529057",
+      "id": "bc-6232657757894929443",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -443,7 +443,7 @@
       "published": "2026-12-18T17:41:27-05:00"
     },
     {
-      "id": "bc-2269638463710617287",
+      "id": "bc-1566543614015553389",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "FreshBooks takes accounting platform offline after security threat",
@@ -452,7 +452,7 @@
       "published": "2026-12-18T16:11:31-05:00"
     },
     {
-      "id": "bc-1250218843597973568",
+      "id": "bc-8549554726569633011",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
