@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:36:19.197039+00:00",
+  "generated_at": "2026-12-23T03:56:43.745063+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,7 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-2695060043897401561",
+      "id": "bc-5825400035094502027",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
@@ -335,7 +335,7 @@
       "published": "2026-12-22T17:32:06-05:00"
     },
     {
-      "id": "bc-5050163937054565576",
+      "id": "bc-6090908325045214783",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -344,7 +344,7 @@
       "published": "2026-12-22T16:25:12-05:00"
     },
     {
-      "id": "bc-1581857219698530994",
+      "id": "bc-5505998155362841298",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "German police investigate teen behind AI-built Prime Market drug platform",
@@ -353,7 +353,7 @@
       "published": "2026-12-22T13:50:58-05:00"
     },
     {
-      "id": "bc-2088789453213399230",
+      "id": "bc-5988142739581679223",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
@@ -362,7 +362,7 @@
       "published": "2026-12-22T11:32:08-05:00"
     },
     {
-      "id": "bc-5536234619880074427",
+      "id": "bc-5824235341814673337",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
@@ -371,7 +371,7 @@
       "published": "2026-12-22T10:36:47-05:00"
     },
     {
-      "id": "bc-7480677529212613381",
+      "id": "bc-6418653891981311920",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Archetyp dark web marketplace admin gets nine years in prison",
@@ -380,7 +380,7 @@
       "published": "2026-12-22T07:17:34-05:00"
     },
     {
-      "id": "bc-6948934161307565719",
+      "id": "bc-6228941315770821515",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
@@ -389,7 +389,7 @@
       "published": "2026-12-22T06:11:31-05:00"
     },
     {
-      "id": "bc-5115060712118955191",
+      "id": "bc-2727223270252978653",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
@@ -398,7 +398,7 @@
       "published": "2026-12-22T05:05:05-05:00"
     },
     {
-      "id": "bc-8999579730786483944",
+      "id": "bc-848776098322641693",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
@@ -407,7 +407,7 @@
       "published": "2026-12-22T04:01:11-05:00"
     },
     {
-      "id": "bc-881930778802987112",
+      "id": "bc-5187243879967515608",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Yazio data breach exposes personal data of 26.5 million users",
@@ -416,7 +416,7 @@
       "published": "2026-12-21T18:00:16-05:00"
     },
     {
-      "id": "bc-7658548438872881113",
+      "id": "bc-9043330875397542310",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
@@ -425,7 +425,7 @@
       "published": "2026-12-21T16:02:55-05:00"
     },
     {
-      "id": "bc-4994307991569848110",
+      "id": "bc-8076533263463002610",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
@@ -434,7 +434,7 @@
       "published": "2026-12-21T14:02:59-05:00"
     },
     {
-      "id": "bc-2271120203949017269",
+      "id": "bc-1656261460775087179",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "LastPass warns of new phishing attacks targeting master passwords",
@@ -443,7 +443,7 @@
       "published": "2026-12-21T11:01:21-05:00"
     },
     {
-      "id": "bc-3307674207964547010",
+      "id": "bc-7683272194600577783",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Coinbase discloses vendor data breach exposing KYC verification info",
@@ -452,7 +452,7 @@
       "published": "2026-12-21T10:26:55-05:00"
     },
     {
-      "id": "bc-3936056970398319841",
+      "id": "bc-2140116221118468051",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
