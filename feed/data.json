@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:56:43.745063+00:00",
+  "generated_at": "2026-12-23T12:51:15.603370+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,34 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-5825400035094502027",
+      "id": "bc-1323741588644941801",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "points": 0,
+      "published": "2026-12-23T05:40:05-05:00"
+    },
+    {
+      "id": "bc-1433143912828776224",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "points": 0,
+      "published": "2026-12-23T04:34:17-05:00"
+    },
+    {
+      "id": "bc-460771706582109516",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "points": 0,
+      "published": "2026-12-23T03:30:49-05:00"
+    },
+    {
+      "id": "bc-7028683360210039390",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
@@ -335,7 +362,7 @@
       "published": "2026-12-22T17:32:06-05:00"
     },
     {
-      "id": "bc-6090908325045214783",
+      "id": "bc-8952816135074654480",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -344,7 +371,7 @@
       "published": "2026-12-22T16:25:12-05:00"
     },
     {
-      "id": "bc-5505998155362841298",
+      "id": "bc-8599245609590984235",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "German police investigate teen behind AI-built Prime Market drug platform",
@@ -353,7 +380,7 @@
       "published": "2026-12-22T13:50:58-05:00"
     },
     {
-      "id": "bc-5988142739581679223",
+      "id": "bc-4741937881376462938",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
@@ -362,7 +389,7 @@
       "published": "2026-12-22T11:32:08-05:00"
     },
     {
-      "id": "bc-5824235341814673337",
+      "id": "bc-3392169009253584601",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
@@ -371,7 +398,7 @@
       "published": "2026-12-22T10:36:47-05:00"
     },
     {
-      "id": "bc-6418653891981311920",
+      "id": "bc-6892076462532358516",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Archetyp dark web marketplace admin gets nine years in prison",
@@ -380,7 +407,7 @@
       "published": "2026-12-22T07:17:34-05:00"
     },
     {
-      "id": "bc-6228941315770821515",
+      "id": "bc-9172965976457593928",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
@@ -389,7 +416,7 @@
       "published": "2026-12-22T06:11:31-05:00"
     },
     {
-      "id": "bc-2727223270252978653",
+      "id": "bc-244015649864870713",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
@@ -398,7 +425,7 @@
       "published": "2026-12-22T05:05:05-05:00"
     },
     {
-      "id": "bc-848776098322641693",
+      "id": "bc-3258819528545924552",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
@@ -407,7 +434,7 @@
       "published": "2026-12-22T04:01:11-05:00"
     },
     {
-      "id": "bc-5187243879967515608",
+      "id": "bc-3449146656259450267",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Yazio data breach exposes personal data of 26.5 million users",
@@ -416,7 +443,7 @@
       "published": "2026-12-21T18:00:16-05:00"
     },
     {
-      "id": "bc-9043330875397542310",
+      "id": "bc-8900852806229694981",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
@@ -425,40 +452,13 @@
       "published": "2026-12-21T16:02:55-05:00"
     },
     {
-      "id": "bc-8076533263463002610",
+      "id": "bc-3348562309425313673",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
       "points": 0,
       "published": "2026-12-21T14:02:59-05:00"
-    },
-    {
-      "id": "bc-1656261460775087179",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-      "points": 0,
-      "published": "2026-12-21T11:01:21-05:00"
-    },
-    {
-      "id": "bc-7683272194600577783",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-      "points": 0,
-      "published": "2026-12-21T10:26:55-05:00"
-    },
-    {
-      "id": "bc-2140116221118468051",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "points": 0,
-      "published": "2026-12-21T10:01:11-05:00"
     }
   ]
 }
