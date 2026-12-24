@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:59:46.794525+00:00",
+  "generated_at": "2026-12-24T12:55:44.670104+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,25 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-8127658581062730425",
+      "id": "bc-7711805109805901085",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "points": 0,
+      "published": "2026-12-24T05:50:25-05:00"
+    },
+    {
+      "id": "bc-1919540006465066396",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "points": 0,
+      "published": "2026-12-24T04:49:51-05:00"
+    },
+    {
+      "id": "bc-8679838991154941081",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -335,7 +353,7 @@
       "published": "2026-12-23T15:56:29-05:00"
     },
     {
-      "id": "bc-2460230964867083984",
+      "id": "bc-5856167238013177624",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Australian agencies pause online services over holidays to thwart hackers",
@@ -344,7 +362,7 @@
       "published": "2026-12-23T15:19:22-05:00"
     },
     {
-      "id": "bc-7810378347038891456",
+      "id": "bc-30326171889960897",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "W3C resets all account passwords after hackers breach its systems",
@@ -353,7 +371,7 @@
       "published": "2026-12-23T13:33:14-05:00"
     },
     {
-      "id": "bc-1380833613441604084",
+      "id": "bc-905120533644673689",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
@@ -362,7 +380,7 @@
       "published": "2026-12-23T12:40:49-05:00"
     },
     {
-      "id": "bc-2468336492882151917",
+      "id": "bc-3174926125600840859",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -371,7 +389,7 @@
       "published": "2026-12-23T10:00:10-05:00"
     },
     {
-      "id": "bc-8517041808543031417",
+      "id": "bc-309702265979934409",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Game marketplace itch.io discloses data breach affecting early users",
@@ -380,7 +398,7 @@
       "published": "2026-12-23T08:54:39-05:00"
     },
     {
-      "id": "bc-5321709012555058490",
+      "id": "bc-7740602951979921927",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Financial services giant Voya discloses data breach affecting advisors",
@@ -389,7 +407,7 @@
       "published": "2026-12-23T05:40:05-05:00"
     },
     {
-      "id": "bc-2188637536645683116",
+      "id": "bc-765698855329854331",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
@@ -398,7 +416,7 @@
       "published": "2026-12-23T04:34:17-05:00"
     },
     {
-      "id": "bc-7760546879594752097",
+      "id": "bc-4052425131026781576",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
@@ -407,7 +425,7 @@
       "published": "2026-12-23T03:30:49-05:00"
     },
     {
-      "id": "bc-690649804926805898",
+      "id": "bc-4307528654717166274",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
@@ -416,7 +434,7 @@
       "published": "2026-12-22T17:32:06-05:00"
     },
     {
-      "id": "bc-6115013948382272805",
+      "id": "bc-9163778185359043486",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -425,7 +443,7 @@
       "published": "2026-12-22T16:25:12-05:00"
     },
     {
-      "id": "bc-4044038035797921826",
+      "id": "bc-352017460308673743",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "German police investigate teen behind AI-built Prime Market drug platform",
@@ -434,31 +452,13 @@
       "published": "2026-12-22T13:50:58-05:00"
     },
     {
-      "id": "bc-4754171855474498869",
+      "id": "bc-3007069793410354772",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
       "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
       "points": 0,
       "published": "2026-12-22T11:32:08-05:00"
-    },
-    {
-      "id": "bc-771190204339125806",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "points": 0,
-      "published": "2026-12-22T10:36:47-05:00"
-    },
-    {
-      "id": "bc-8231404074706667908",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "points": 0,
-      "published": "2026-12-22T07:17:34-05:00"
     }
   ]
 }
