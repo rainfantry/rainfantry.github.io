@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:47:49.429686+00:00",
+  "generated_at": "2026-12-25T22:16:44.900765+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,16 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-8542219175603041291",
+      "id": "bc-2052374063126415332",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "points": 0,
+      "published": "2026-12-25T10:21:32-05:00"
+    },
+    {
+      "id": "bc-6992819467755692387",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -335,7 +344,7 @@
       "published": "2026-12-24T15:35:45-05:00"
     },
     {
-      "id": "bc-1016450241344552277",
+      "id": "bc-4955425278596767815",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -344,7 +353,7 @@
       "published": "2026-12-24T09:00:43-05:00"
     },
     {
-      "id": "bc-4724522970983794395",
+      "id": "bc-93425525003821443",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
@@ -353,7 +362,7 @@
       "published": "2026-12-24T08:02:50-05:00"
     },
     {
-      "id": "bc-610194959123091840",
+      "id": "bc-7080443218399011467",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
@@ -362,7 +371,7 @@
       "published": "2026-12-24T05:50:25-05:00"
     },
     {
-      "id": "bc-7837024416686936598",
+      "id": "bc-4508885077551068309",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "MongoDB warns of critical flaw enabling admin password resets",
@@ -371,7 +380,7 @@
       "published": "2026-12-24T04:49:51-05:00"
     },
     {
-      "id": "bc-3286493884964710683",
+      "id": "bc-3426887381800392211",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -380,7 +389,7 @@
       "published": "2026-12-23T15:56:29-05:00"
     },
     {
-      "id": "bc-936462224110187956",
+      "id": "bc-3119058296277875425",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Australian agencies pause online services over holidays to thwart hackers",
@@ -389,7 +398,7 @@
       "published": "2026-12-23T15:19:22-05:00"
     },
     {
-      "id": "bc-8191382841767550916",
+      "id": "bc-8133992220920599135",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "W3C resets all account passwords after hackers breach its systems",
@@ -398,7 +407,7 @@
       "published": "2026-12-23T13:33:14-05:00"
     },
     {
-      "id": "bc-8303005449209992076",
+      "id": "bc-2587093234877577736",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
@@ -407,7 +416,7 @@
       "published": "2026-12-23T12:40:49-05:00"
     },
     {
-      "id": "bc-800977871359297407",
+      "id": "bc-5122883218525090295",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -416,7 +425,7 @@
       "published": "2026-12-23T10:00:10-05:00"
     },
     {
-      "id": "bc-1296576763164066173",
+      "id": "bc-7976504379780157138",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Game marketplace itch.io discloses data breach affecting early users",
@@ -425,7 +434,7 @@
       "published": "2026-12-23T08:54:39-05:00"
     },
     {
-      "id": "bc-4742549805138171929",
+      "id": "bc-3201763620041119272",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Financial services giant Voya discloses data breach affecting advisors",
@@ -434,7 +443,7 @@
       "published": "2026-12-23T05:40:05-05:00"
     },
     {
-      "id": "bc-2833150489862334889",
+      "id": "bc-1450549158708842839",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
@@ -443,22 +452,13 @@
       "published": "2026-12-23T04:34:17-05:00"
     },
     {
-      "id": "bc-2971193822326515334",
+      "id": "bc-8340641395853560813",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
       "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
       "points": 0,
       "published": "2026-12-23T03:30:49-05:00"
-    },
-    {
-      "id": "bc-725485156551723493",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-      "points": 0,
-      "published": "2026-12-22T17:32:06-05:00"
     }
   ]
 }
