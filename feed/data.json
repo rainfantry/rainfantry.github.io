@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:17:39.404466+00:00",
+  "generated_at": "2026-12-27T12:18:51.201825+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,7 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-8113875422476907270",
+      "id": "bc-8697872758438013703",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -335,7 +335,7 @@
       "published": "2026-12-26T11:49:38-05:00"
     },
     {
-      "id": "bc-604079064214703676",
+      "id": "bc-91379003401135015",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
@@ -344,7 +344,7 @@
       "published": "2026-12-26T10:32:34-05:00"
     },
     {
-      "id": "bc-1208423885325392377",
+      "id": "bc-6893153782190416418",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
@@ -353,7 +353,7 @@
       "published": "2026-12-26T09:31:40-05:00"
     },
     {
-      "id": "bc-6717836486458899296",
+      "id": "bc-6248173825412803166",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
@@ -362,7 +362,7 @@
       "published": "2026-12-25T10:21:32-05:00"
     },
     {
-      "id": "bc-2908754873246602280",
+      "id": "bc-2062884471282516081",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -371,7 +371,7 @@
       "published": "2026-12-24T15:35:45-05:00"
     },
     {
-      "id": "bc-869350332110821759",
+      "id": "bc-4739354987002521390",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -380,7 +380,7 @@
       "published": "2026-12-24T09:00:43-05:00"
     },
     {
-      "id": "bc-7302272694510363956",
+      "id": "bc-4197089888879990031",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
@@ -389,7 +389,7 @@
       "published": "2026-12-24T08:02:50-05:00"
     },
     {
-      "id": "bc-1557258081184690078",
+      "id": "bc-5558126106783935375",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
@@ -398,7 +398,7 @@
       "published": "2026-12-24T05:50:25-05:00"
     },
     {
-      "id": "bc-3162645037802112808",
+      "id": "bc-4839871105974485123",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "MongoDB warns of critical flaw enabling admin password resets",
@@ -407,7 +407,7 @@
       "published": "2026-12-24T04:49:51-05:00"
     },
     {
-      "id": "bc-9205619792854809893",
+      "id": "bc-2230629075505523857",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -416,7 +416,7 @@
       "published": "2026-12-23T15:56:29-05:00"
     },
     {
-      "id": "bc-8396564360752025606",
+      "id": "bc-2735965023342216515",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Australian agencies pause online services over holidays to thwart hackers",
@@ -425,7 +425,7 @@
       "published": "2026-12-23T15:19:22-05:00"
     },
     {
-      "id": "bc-5723541225968605464",
+      "id": "bc-2393155515242022169",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "W3C resets all account passwords after hackers breach its systems",
@@ -434,7 +434,7 @@
       "published": "2026-12-23T13:33:14-05:00"
     },
     {
-      "id": "bc-5060412892545795822",
+      "id": "bc-2483881249752974725",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
@@ -443,7 +443,7 @@
       "published": "2026-12-23T12:40:49-05:00"
     },
     {
-      "id": "bc-3488836164639080365",
+      "id": "bc-2876424061533818793",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -452,7 +452,7 @@
       "published": "2026-12-23T10:00:10-05:00"
     },
     {
-      "id": "bc-8139358633384339747",
+      "id": "bc-967983551599521763",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Game marketplace itch.io discloses data breach affecting early users",
