@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T01:21:01.520371+00:00",
-  "item_count": 50,
+  "generated_at": "2026-12-29T14:10:41.623048+00:00",
+  "item_count": 48,
   "sources": [
     "cisa_kev",
     "nvd",
@@ -326,25 +326,43 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "hn-47392677",
-      "source": "Hacker News",
-      "source_icon": "🔶",
-      "title": "Show HN: Open-source playground to red-team AI agents with exploits published",
-      "url": "https://github.com/fabraix/playground",
-      "points": 30,
-      "published": "2026-03-15T22:29:46Z"
+      "id": "bc-5175724072358857013",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "points": 0,
+      "published": "2026-12-29T07:28:42-05:00"
     },
     {
-      "id": "hn-47299481",
-      "source": "Hacker News",
-      "source_icon": "🔶",
-      "title": "Microsoft releases urgent Office patch. Russian-state hackers pounce",
-      "url": "https://arstechnica.com/security/2026/02/russian-state-hackers-exploit-office-vulnerability-to-infect-computers/",
-      "points": 11,
-      "published": "2026-03-08T18:05:17Z"
+      "id": "bc-7777921761917709215",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "points": 0,
+      "published": "2026-12-29T05:56:50-05:00"
     },
     {
-      "id": "bc-8423448697484625672",
+      "id": "bc-5990714170434628538",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "points": 0,
+      "published": "2026-12-29T04:16:32-05:00"
+    },
+    {
+      "id": "bc-7494125221894674994",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "points": 0,
+      "published": "2026-12-29T03:14:58-05:00"
+    },
+    {
+      "id": "bc-650098696449819847",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Japan suspends some online services after My Number Portal breach",
@@ -353,7 +371,7 @@
       "published": "2026-12-28T17:51:08-05:00"
     },
     {
-      "id": "bc-4132083998059909523",
+      "id": "bc-5176033043690548348",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Blackboard confirms security breach behind global LMS outage",
@@ -362,7 +380,7 @@
       "published": "2026-12-28T16:37:41-05:00"
     },
     {
-      "id": "bc-817180693193398492",
+      "id": "bc-5512128088898020479",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
@@ -371,7 +389,7 @@
       "published": "2026-12-28T14:59:35-05:00"
     },
     {
-      "id": "bc-8706142464236933999",
+      "id": "bc-1153347087305236689",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
@@ -380,7 +398,7 @@
       "published": "2026-12-28T10:45:22-05:00"
     },
     {
-      "id": "bc-1150922865946034436",
+      "id": "bc-4546042316062534839",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Anthropic removes Claude app system scanner after privacy backlash",
@@ -389,7 +407,7 @@
       "published": "2026-12-28T10:23:54-05:00"
     },
     {
-      "id": "bc-7621729889738107931",
+      "id": "bc-7625060096449956232",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft to disable Exchange Online basic auth by default in January",
@@ -398,7 +416,7 @@
       "published": "2026-12-28T09:39:18-05:00"
     },
     {
-      "id": "bc-5997088845442351703",
+      "id": "bc-4761741460347918725",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft Teams now lets admins block custom file extensions",
@@ -407,7 +425,7 @@
       "published": "2026-12-28T08:28:56-05:00"
     },
     {
-      "id": "bc-1921608160592319113",
+      "id": "bc-7342243754297955887",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Academic publishing giant Springer Nature hit by cyberattack",
@@ -416,7 +434,7 @@
       "published": "2026-12-28T07:23:41-05:00"
     },
     {
-      "id": "bc-5791498710446081702",
+      "id": "bc-7121511823707484989",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Vodafone data breach exposes banking details of some UK customers",
@@ -425,7 +443,7 @@
       "published": "2026-12-27T11:40:59-05:00"
     },
     {
-      "id": "bc-5132364954330236711",
+      "id": "bc-8412390868955831264",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Rogers warns of data breach impacting internet and TV customers",
@@ -434,49 +452,13 @@
       "published": "2026-12-27T10:37:46-05:00"
     },
     {
-      "id": "bc-6296228741759038843",
+      "id": "bc-5586372974980445264",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "points": 0,
       "published": "2026-12-26T11:49:38-05:00"
-    },
-    {
-      "id": "bc-7111254170465712659",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "points": 0,
-      "published": "2026-12-26T10:32:34-05:00"
-    },
-    {
-      "id": "bc-4872737613851950775",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "points": 0,
-      "published": "2026-12-26T09:31:40-05:00"
-    },
-    {
-      "id": "bc-9059420732670730332",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "points": 0,
-      "published": "2026-12-25T10:21:32-05:00"
-    },
-    {
-      "id": "bc-3879021009155938581",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "points": 0,
-      "published": "2026-12-24T15:35:45-05:00"
     }
   ]
 }
