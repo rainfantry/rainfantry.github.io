@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T15:01:53.397202+00:00",
-  "item_count": 48,
+  "generated_at": "2026-12-29T01:21:01.520371+00:00",
+  "item_count": 50,
   "sources": [
     "cisa_kev",
     "nvd",
@@ -326,7 +326,70 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-4821765695632297876",
+      "id": "hn-47392677",
+      "source": "Hacker News",
+      "source_icon": "🔶",
+      "title": "Show HN: Open-source playground to red-team AI agents with exploits published",
+      "url": "https://github.com/fabraix/playground",
+      "points": 30,
+      "published": "2026-03-15T22:29:46Z"
+    },
+    {
+      "id": "hn-47299481",
+      "source": "Hacker News",
+      "source_icon": "🔶",
+      "title": "Microsoft releases urgent Office patch. Russian-state hackers pounce",
+      "url": "https://arstechnica.com/security/2026/02/russian-state-hackers-exploit-office-vulnerability-to-infect-computers/",
+      "points": 11,
+      "published": "2026-03-08T18:05:17Z"
+    },
+    {
+      "id": "bc-8423448697484625672",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "points": 0,
+      "published": "2026-12-28T17:51:08-05:00"
+    },
+    {
+      "id": "bc-4132083998059909523",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "points": 0,
+      "published": "2026-12-28T16:37:41-05:00"
+    },
+    {
+      "id": "bc-817180693193398492",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "points": 0,
+      "published": "2026-12-28T14:59:35-05:00"
+    },
+    {
+      "id": "bc-8706142464236933999",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "points": 0,
+      "published": "2026-12-28T10:45:22-05:00"
+    },
+    {
+      "id": "bc-1150922865946034436",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "points": 0,
+      "published": "2026-12-28T10:23:54-05:00"
+    },
+    {
+      "id": "bc-7621729889738107931",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft to disable Exchange Online basic auth by default in January",
@@ -335,7 +398,7 @@
       "published": "2026-12-28T09:39:18-05:00"
     },
     {
-      "id": "bc-5124315405628708799",
+      "id": "bc-5997088845442351703",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft Teams now lets admins block custom file extensions",
@@ -344,7 +407,7 @@
       "published": "2026-12-28T08:28:56-05:00"
     },
     {
-      "id": "bc-3932750406073800644",
+      "id": "bc-1921608160592319113",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Academic publishing giant Springer Nature hit by cyberattack",
@@ -353,7 +416,7 @@
       "published": "2026-12-28T07:23:41-05:00"
     },
     {
-      "id": "bc-2341310775305100077",
+      "id": "bc-5791498710446081702",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Vodafone data breach exposes banking details of some UK customers",
@@ -362,7 +425,7 @@
       "published": "2026-12-27T11:40:59-05:00"
     },
     {
-      "id": "bc-7510387046405384218",
+      "id": "bc-5132364954330236711",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Rogers warns of data breach impacting internet and TV customers",
@@ -371,7 +434,7 @@
       "published": "2026-12-27T10:37:46-05:00"
     },
     {
-      "id": "bc-3927644578488372003",
+      "id": "bc-6296228741759038843",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -380,7 +443,7 @@
       "published": "2026-12-26T11:49:38-05:00"
     },
     {
-      "id": "bc-4167512818679790265",
+      "id": "bc-7111254170465712659",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
@@ -389,7 +452,7 @@
       "published": "2026-12-26T10:32:34-05:00"
     },
     {
-      "id": "bc-6903263074718862829",
+      "id": "bc-4872737613851950775",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
@@ -398,7 +461,7 @@
       "published": "2026-12-26T09:31:40-05:00"
     },
     {
-      "id": "bc-8834133447817824817",
+      "id": "bc-9059420732670730332",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
@@ -407,58 +470,13 @@
       "published": "2026-12-25T10:21:32-05:00"
     },
     {
-      "id": "bc-8278107034026896556",
+      "id": "bc-3879021009155938581",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "points": 0,
       "published": "2026-12-24T15:35:45-05:00"
-    },
-    {
-      "id": "bc-5480462214259463089",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "points": 0,
-      "published": "2026-12-24T09:00:43-05:00"
-    },
-    {
-      "id": "bc-8675215996071076856",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "points": 0,
-      "published": "2026-12-24T08:02:50-05:00"
-    },
-    {
-      "id": "bc-1453541833973525355",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "points": 0,
-      "published": "2026-12-24T05:50:25-05:00"
-    },
-    {
-      "id": "bc-4774359561498464385",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "points": 0,
-      "published": "2026-12-24T04:49:51-05:00"
-    },
-    {
-      "id": "bc-3936000329310517980",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "points": 0,
-      "published": "2026-12-23T15:56:29-05:00"
     }
   ]
 }
