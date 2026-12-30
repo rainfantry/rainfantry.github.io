@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T22:55:45.000882+00:00",
-  "item_count": 48,
+  "generated_at": "2026-12-30T04:01:56.519153+00:00",
+  "item_count": 38,
   "sources": [
     "cisa_kev",
     "nvd",
@@ -209,96 +209,6 @@
       "published": "2022-05-03"
     },
     {
-      "id": "nvd-CVE-1999-0095",
-      "source": "NVD",
-      "source_icon": "🛡️",
-      "title": "CVE-1999-0095: The debug command in Sendmail is enabled, allowing attackers to execute commands as root.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-0095",
-      "points": 100,
-      "published": "1988-10-01T04:00:00.000"
-    },
-    {
-      "id": "nvd-CVE-1999-0082",
-      "source": "NVD",
-      "source_icon": "🛡️",
-      "title": "CVE-1999-0082: CWD ~root command in ftpd allows root access.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-0082",
-      "points": 100,
-      "published": "1988-11-11T05:00:00.000"
-    },
-    {
-      "id": "nvd-CVE-1999-1471",
-      "source": "NVD",
-      "source_icon": "🛡️",
-      "title": "CVE-1999-1471: Buffer overflow in passwd in BSD based operating systems 4.3 and earlier allows local users to gain root privileges by s...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-1471",
-      "points": 72,
-      "published": "1989-01-01T05:00:00.000"
-    },
-    {
-      "id": "nvd-CVE-1999-1122",
-      "source": "NVD",
-      "source_icon": "🛡️",
-      "title": "CVE-1999-1122: Vulnerability in restore in SunOS 4.0.3 and earlier allows local users to gain privileges.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-1122",
-      "points": 46,
-      "published": "1989-07-26T04:00:00.000"
-    },
-    {
-      "id": "nvd-CVE-1999-1467",
-      "source": "NVD",
-      "source_icon": "🛡️",
-      "title": "CVE-1999-1467: Vulnerability in rcp on SunOS 4.0.x allows remote attackers from trusted hosts to execute arbitrary commands as root, po...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-1467",
-      "points": 100,
-      "published": "1989-10-26T04:00:00.000"
-    },
-    {
-      "id": "nvd-CVE-1999-1506",
-      "source": "NVD",
-      "source_icon": "🛡️",
-      "title": "CVE-1999-1506: Vulnerability in SMI Sendmail 4.0 and earlier, on SunOS up to 4.0.3, allows remote attackers to access user bin.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-1506",
-      "points": 75,
-      "published": "1990-01-29T05:00:00.000"
-    },
-    {
-      "id": "nvd-CVE-1999-0084",
-      "source": "NVD",
-      "source_icon": "🛡️",
-      "title": "CVE-1999-0084: Certain NFS servers allow users to use mknod to gain privileges by creating a writable kmem device and setting the UID t...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-0084",
-      "points": 84,
-      "published": "1990-05-01T04:00:00.000"
-    },
-    {
-      "id": "nvd-CVE-2000-0388",
-      "source": "NVD",
-      "source_icon": "🛡️",
-      "title": "CVE-2000-0388: Buffer overflow in FreeBSD libmytinfo library allows local users to execute commands via a long TERMCAP environmental va...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2000-0388",
-      "points": 75,
-      "published": "1990-05-09T04:00:00.000"
-    },
-    {
-      "id": "nvd-CVE-1999-0209",
-      "source": "NVD",
-      "source_icon": "🛡️",
-      "title": "CVE-1999-0209: The SunView (SunTools) selection_svc facility allows remote users to read files.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-0209",
-      "points": 50,
-      "published": "1990-08-14T04:00:00.000"
-    },
-    {
-      "id": "nvd-CVE-1999-1198",
-      "source": "NVD",
-      "source_icon": "🛡️",
-      "title": "CVE-1999-1198: BuildDisk program on NeXT systems before 2.0 does not prompt users for the root password, which allows local users to ga...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-1198",
-      "points": 72,
-      "published": "1990-10-03T04:00:00.000"
-    },
-    {
       "id": "hn-48609231",
       "source": "Hacker News",
       "source_icon": "🔶",
@@ -326,7 +236,7 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-4469581961035788062",
+      "id": "bc-6924154133293028313",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
@@ -335,7 +245,7 @@
       "published": "2026-12-29T15:36:45-05:00"
     },
     {
-      "id": "bc-2191421835696290632",
+      "id": "bc-83613191108489152",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
@@ -344,7 +254,7 @@
       "published": "2026-12-29T14:17:32-05:00"
     },
     {
-      "id": "bc-9054122573957330421",
+      "id": "bc-3920845755104296818",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
@@ -353,7 +263,7 @@
       "published": "2026-12-29T11:32:43-05:00"
     },
     {
-      "id": "bc-6558299542688553922",
+      "id": "bc-2497694611360994966",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
@@ -362,7 +272,7 @@
       "published": "2026-12-29T10:00:16-05:00"
     },
     {
-      "id": "bc-2284309518920988995",
+      "id": "bc-8657659891545595364",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hidden Claude Code data collector used on less than 10% of users",
@@ -371,7 +281,7 @@
       "published": "2026-12-29T09:43:10-05:00"
     },
     {
-      "id": "bc-2069219504246052456",
+      "id": "bc-7171747975238408481",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Red Hat takes Ansible Galaxy offline following security breach",
@@ -380,7 +290,7 @@
       "published": "2026-12-29T07:28:42-05:00"
     },
     {
-      "id": "bc-1459328804536445040",
+      "id": "bc-6513454803259361339",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft Defender fails to block malicious sites on iPhones",
@@ -389,7 +299,7 @@
       "published": "2026-12-29T05:56:50-05:00"
     },
     {
-      "id": "bc-4425221453881410418",
+      "id": "bc-8010832842499151159",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
@@ -398,7 +308,7 @@
       "published": "2026-12-29T04:16:32-05:00"
     },
     {
-      "id": "bc-6017123754574308566",
+      "id": "bc-120484025514621037",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Citrix discloses breach, urges customers to rotate credentials",
@@ -407,7 +317,7 @@
       "published": "2026-12-29T03:14:58-05:00"
     },
     {
-      "id": "bc-4535281892742079079",
+      "id": "bc-570224131555887292",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Japan suspends some online services after My Number Portal breach",
@@ -416,7 +326,7 @@
       "published": "2026-12-28T17:51:08-05:00"
     },
     {
-      "id": "bc-6260224575668805631",
+      "id": "bc-2407182284690139958",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Blackboard confirms security breach behind global LMS outage",
@@ -425,7 +335,7 @@
       "published": "2026-12-28T16:37:41-05:00"
     },
     {
-      "id": "bc-3824146377360040098",
+      "id": "bc-2602522971306007022",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
@@ -434,7 +344,7 @@
       "published": "2026-12-28T14:59:35-05:00"
     },
     {
-      "id": "bc-273318797412152566",
+      "id": "bc-3075098897553663143",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
@@ -443,7 +353,7 @@
       "published": "2026-12-28T10:45:22-05:00"
     },
     {
-      "id": "bc-1642030132533201642",
+      "id": "bc-7485443740422462825",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Anthropic removes Claude app system scanner after privacy backlash",
@@ -452,7 +362,7 @@
       "published": "2026-12-28T10:23:54-05:00"
     },
     {
-      "id": "bc-21942254973087254",
+      "id": "bc-8893478044504875099",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft to disable Exchange Online basic auth by default in January",
