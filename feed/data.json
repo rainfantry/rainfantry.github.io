@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:21:00.323876+00:00",
+  "generated_at": "2026-12-30T23:38:21.861613+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,43 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-2272859457508189963",
+      "id": "bc-758077038694408300",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "points": 0,
+      "published": "2026-12-30T17:47:28-05:00"
+    },
+    {
+      "id": "bc-758624891525713149",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "points": 0,
+      "published": "2026-12-30T11:31:42-05:00"
+    },
+    {
+      "id": "bc-3752647877492473063",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "points": 0,
+      "published": "2026-12-30T10:26:18-05:00"
+    },
+    {
+      "id": "bc-4132920681788008817",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "points": 0,
+      "published": "2026-12-30T08:58:29-05:00"
+    },
+    {
+      "id": "bc-8751980814046204376",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Webinar: Why protecting passwords is no longer enough",
@@ -335,7 +371,7 @@
       "published": "2026-12-30T08:10:18-05:00"
     },
     {
-      "id": "bc-4170723652732457767",
+      "id": "bc-56213090839442336",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
@@ -344,7 +380,7 @@
       "published": "2026-12-30T07:51:52-05:00"
     },
     {
-      "id": "bc-8963179865042869631",
+      "id": "bc-4746604719606759361",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Coinbase says Christmas Day hack didn't affect customer funds",
@@ -353,7 +389,7 @@
       "published": "2026-12-30T04:16:32-05:00"
     },
     {
-      "id": "bc-2414543892866214702",
+      "id": "bc-1504091572964240574",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
@@ -362,7 +398,7 @@
       "published": "2026-12-30T03:14:11-05:00"
     },
     {
-      "id": "bc-7679545410176186727",
+      "id": "bc-3571580708143867235",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
@@ -371,7 +407,7 @@
       "published": "2026-12-29T15:36:45-05:00"
     },
     {
-      "id": "bc-4683776703134512940",
+      "id": "bc-8128831098033755923",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
@@ -380,7 +416,7 @@
       "published": "2026-12-29T14:17:32-05:00"
     },
     {
-      "id": "bc-32504826319960482",
+      "id": "bc-4406488834774466702",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
@@ -389,7 +425,7 @@
       "published": "2026-12-29T11:32:43-05:00"
     },
     {
-      "id": "bc-498839756703616316",
+      "id": "bc-5627076355288083258",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
@@ -398,7 +434,7 @@
       "published": "2026-12-29T10:00:16-05:00"
     },
     {
-      "id": "bc-4929854819394748552",
+      "id": "bc-4179623145834913907",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hidden Claude Code data collector used on less than 10% of users",
@@ -407,7 +443,7 @@
       "published": "2026-12-29T09:43:10-05:00"
     },
     {
-      "id": "bc-6394416138802562738",
+      "id": "bc-1477769164397944804",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Red Hat takes Ansible Galaxy offline following security breach",
@@ -416,49 +452,13 @@
       "published": "2026-12-29T07:28:42-05:00"
     },
     {
-      "id": "bc-163692594591188240",
+      "id": "bc-5046798840368185064",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft Defender fails to block malicious sites on iPhones",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
       "points": 0,
       "published": "2026-12-29T05:56:50-05:00"
-    },
-    {
-      "id": "bc-4368009408455846964",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "points": 0,
-      "published": "2026-12-29T04:16:32-05:00"
-    },
-    {
-      "id": "bc-1481934710072601720",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-      "points": 0,
-      "published": "2026-12-29T03:14:58-05:00"
-    },
-    {
-      "id": "bc-8972209355484083927",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "points": 0,
-      "published": "2026-12-28T17:51:08-05:00"
-    },
-    {
-      "id": "bc-3833508363819308423",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "points": 0,
-      "published": "2026-12-28T16:37:41-05:00"
     }
   ]
 }
