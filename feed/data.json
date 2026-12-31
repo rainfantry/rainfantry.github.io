@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:38:21.861613+00:00",
+  "generated_at": "2026-12-31T04:13:22.260082+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,7 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-758077038694408300",
+      "id": "bc-8047863313518078392",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -335,7 +335,7 @@
       "published": "2026-12-30T17:47:28-05:00"
     },
     {
-      "id": "bc-758624891525713149",
+      "id": "bc-1452660622702404278",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Princess Cruises phishing emails use real customer booking data",
@@ -344,7 +344,7 @@
       "published": "2026-12-30T11:31:42-05:00"
     },
     {
-      "id": "bc-3752647877492473063",
+      "id": "bc-8341584867194244338",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
@@ -353,7 +353,7 @@
       "published": "2026-12-30T10:26:18-05:00"
     },
     {
-      "id": "bc-4132920681788008817",
+      "id": "bc-6673287405215646227",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Apache Software Foundation discloses breach, resets credentials",
@@ -362,7 +362,7 @@
       "published": "2026-12-30T08:58:29-05:00"
     },
     {
-      "id": "bc-8751980814046204376",
+      "id": "bc-6048840681124376020",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Webinar: Why protecting passwords is no longer enough",
@@ -371,7 +371,7 @@
       "published": "2026-12-30T08:10:18-05:00"
     },
     {
-      "id": "bc-56213090839442336",
+      "id": "bc-5231076346466695057",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
@@ -380,7 +380,7 @@
       "published": "2026-12-30T07:51:52-05:00"
     },
     {
-      "id": "bc-4746604719606759361",
+      "id": "bc-2505342623136306006",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Coinbase says Christmas Day hack didn't affect customer funds",
@@ -389,7 +389,7 @@
       "published": "2026-12-30T04:16:32-05:00"
     },
     {
-      "id": "bc-1504091572964240574",
+      "id": "bc-8897078371926417324",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
@@ -398,7 +398,7 @@
       "published": "2026-12-30T03:14:11-05:00"
     },
     {
-      "id": "bc-3571580708143867235",
+      "id": "bc-1861918892651405642",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
@@ -407,7 +407,7 @@
       "published": "2026-12-29T15:36:45-05:00"
     },
     {
-      "id": "bc-8128831098033755923",
+      "id": "bc-7389202722032177624",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
@@ -416,7 +416,7 @@
       "published": "2026-12-29T14:17:32-05:00"
     },
     {
-      "id": "bc-4406488834774466702",
+      "id": "bc-3376525342289330279",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
@@ -425,7 +425,7 @@
       "published": "2026-12-29T11:32:43-05:00"
     },
     {
-      "id": "bc-5627076355288083258",
+      "id": "bc-409270829247183913",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
@@ -434,7 +434,7 @@
       "published": "2026-12-29T10:00:16-05:00"
     },
     {
-      "id": "bc-4179623145834913907",
+      "id": "bc-1054925173460422266",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hidden Claude Code data collector used on less than 10% of users",
@@ -443,7 +443,7 @@
       "published": "2026-12-29T09:43:10-05:00"
     },
     {
-      "id": "bc-1477769164397944804",
+      "id": "bc-9177051215753654447",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Red Hat takes Ansible Galaxy offline following security breach",
@@ -452,7 +452,7 @@
       "published": "2026-12-29T07:28:42-05:00"
     },
     {
-      "id": "bc-5046798840368185064",
+      "id": "bc-2397292929068764088",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Microsoft Defender fails to block malicious sites on iPhones",
