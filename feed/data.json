@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:38:15.181534+00:00",
+  "generated_at": "2026-12-31T22:56:06.556448+00:00",
   "item_count": 48,
   "sources": [
     "cisa_kev",
@@ -326,7 +326,43 @@
       "published": "2026-04-22T16:14:32Z"
     },
     {
-      "id": "bc-7955206340044634815",
+      "id": "bc-3706068405556859149",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "points": 0,
+      "published": "2026-12-31T15:56:54-05:00"
+    },
+    {
+      "id": "bc-3451349910674500498",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "points": 0,
+      "published": "2026-12-31T11:14:11-05:00"
+    },
+    {
+      "id": "bc-2112562756500419891",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "points": 0,
+      "published": "2026-12-31T10:49:47-05:00"
+    },
+    {
+      "id": "bc-7316430204465588294",
+      "source": "BleepingComputer",
+      "source_icon": "📰",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "points": 0,
+      "published": "2026-12-31T09:45:30-05:00"
+    },
+    {
+      "id": "bc-5862674361127021739",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New Vim flaw allows Linux, macOS command execution when opening files",
@@ -335,7 +371,7 @@
       "published": "2026-12-31T03:15:23-05:00"
     },
     {
-      "id": "bc-7582379945023141530",
+      "id": "bc-6776717172099566396",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -344,7 +380,7 @@
       "published": "2026-12-30T17:47:28-05:00"
     },
     {
-      "id": "bc-6659340846158805645",
+      "id": "bc-3119227620794378034",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Princess Cruises phishing emails use real customer booking data",
@@ -353,7 +389,7 @@
       "published": "2026-12-30T11:31:42-05:00"
     },
     {
-      "id": "bc-1283991731890983801",
+      "id": "bc-8421881469454315878",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
@@ -362,7 +398,7 @@
       "published": "2026-12-30T10:26:18-05:00"
     },
     {
-      "id": "bc-2628334913836039870",
+      "id": "bc-5252582017882613994",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Apache Software Foundation discloses breach, resets credentials",
@@ -371,7 +407,7 @@
       "published": "2026-12-30T08:58:29-05:00"
     },
     {
-      "id": "bc-7114716546306497668",
+      "id": "bc-4256739720478849569",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Webinar: Why protecting passwords is no longer enough",
@@ -380,7 +416,7 @@
       "published": "2026-12-30T08:10:18-05:00"
     },
     {
-      "id": "bc-5716328245568939647",
+      "id": "bc-7787142380083251245",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
@@ -389,7 +425,7 @@
       "published": "2026-12-30T07:51:52-05:00"
     },
     {
-      "id": "bc-3098335241685233832",
+      "id": "bc-1518169039421712546",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Coinbase says Christmas Day hack didn't affect customer funds",
@@ -398,7 +434,7 @@
       "published": "2026-12-30T04:16:32-05:00"
     },
     {
-      "id": "bc-434530678560688744",
+      "id": "bc-7930574717311408099",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
@@ -407,7 +443,7 @@
       "published": "2026-12-30T03:14:11-05:00"
     },
     {
-      "id": "bc-7789297183584798111",
+      "id": "bc-3175772641648686876",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
@@ -416,49 +452,13 @@
       "published": "2026-12-29T15:36:45-05:00"
     },
     {
-      "id": "bc-2816970424708996500",
+      "id": "bc-441719491028026533",
       "source": "BleepingComputer",
       "source_icon": "📰",
       "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
       "points": 0,
       "published": "2026-12-29T14:17:32-05:00"
-    },
-    {
-      "id": "bc-6131390852042504364",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "points": 0,
-      "published": "2026-12-29T11:32:43-05:00"
-    },
-    {
-      "id": "bc-6013149285686610270",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "points": 0,
-      "published": "2026-12-29T10:00:16-05:00"
-    },
-    {
-      "id": "bc-2713970953149597837",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Hidden Claude Code data collector used on less than 10% of users",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "points": 0,
-      "published": "2026-12-29T09:43:10-05:00"
-    },
-    {
-      "id": "bc-640948809764819533",
-      "source": "BleepingComputer",
-      "source_icon": "📰",
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "points": 0,
-      "published": "2026-12-29T07:28:42-05:00"
     }
   ]
 }
